@@ -109,6 +109,8 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-moviespherebr
 https://stmv.webtvninjas.com.br/mailson6054/mailson6054/playlist.m3u8
 #EXTINF:-1 group-title="Canais | FILMES E SERIES" tvg-logo="https://imgur.com/f35UF5q.png" tvg-id="",MyTime Movies
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist720p.m3u8?ManoTV
+#EXTINF:-1 group-title="Canais | FILMES E SERIES" tvg-logo="https://i.imgur.com/I4TE7hb.png" tvg-id="",PLAYPOCA FILMES
+http://tv.mapfibra.com.br:8555/live/10823/123456/326.m3u8
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://i.imgur.com/dgGgYjc.png" tvg-id="TDCBHD.br",Discovery Channel FHD
 http://138.204.86.4:8080/DISCOVERY_HD/index.m3u8
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://i.imgur.com/dgGgYjc.png" tvg-id="TDCBHD.br",Discovery Channel HD
@@ -189,30 +191,32 @@ https://trace-brazuca-lg-br.amagi.tv/hls/amagi_hls_data_tracetvAA-trace-brazuca-
 http://video01.soultv.com.br/viajandopelobrasil/viajandopelobrasil/playlist.m3u8?ManoTV
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://images.pluto.tv/channels/63eba66da8b2270008436b10/colorLogoPNG.png" tvg-id="",World Poker Tour
 https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/WPT/World_Poker_Tour_BR/World_Poker_Tour.m3u8
+#EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://vivaxtv.com.br/wp-content/uploads/2025/08/Vivax-Logotipo-Paleta-6-1024x426.png" tvg-id="",VIVAX TV
+http://tv.mapfibra.com.br:8555/live/10823/123456/333.m3u8
 #EXTINF:-1 group-title="Canais | SporTV" tvg-logo="https://i.imgur.com/bwqLqyg.png" tvg-id="SPORVHD.br (m3u4u)" 1,SporTV HD
-https://cr7v.short.gy/ManoTV/Spor1/index.m3u8
+https://manotv.s.gy/Sp1/index.m3u8
 #EXTINF:-1 group-title="Canais | SporTV" tvg-logo="https://i.imgur.com/bwqLqyg.png" tvg-id="SPORVHD.br (m3u4u)" 1,SporTV FHD
 https://cr7v.short.gy/ManoTV/S1/index.m3u8
 #EXTINF:-1 group-title="Canais | SporTV" tvg-logo="https://i.imgur.com/ZpjPkqS.png" tvg-id="SPOR2HD.br (m3u4u)",SporTV 2 HD
-https://cr7v.short.gy/ManoTV/S2/index.m3u8
+https://manotv.s.gy/Sp2/index.m3u8
 #EXTINF:-1 group-title="Canais | SporTV" tvg-logo="https://i.imgur.com/ttHpdGp.png" tvg-id="SPOR3HD.br (m3u4u)" group-title= "Canais | SporTV",SporTV 3 FHD
-https://cr7v.short.gy/ManoTV/S3/index.m3u8
+https://manotv.s.gy/Sp3/index.m3u8
 #EXTINF:-1 group-title="Canais | ESPN" tvg-logo="https://i.imgur.com/CkoAvYH.png" tvg-id="ESPNBRS.br",ESPN HD
-https://cr7v.short.gy/live25/spn/Index.m3u8
+https://cdn-sp2.satlabscloud.com.br/ESPN_HD/index.m3u8?token=ulDZjn1kAAan1kzoXmUL1B84gijOI6v7
 #EXTINF:-1 group-title="Canais | ESPN" tvg-logo="https://i.imgur.com/CkoAvYH.png" tvg-id="ESPNBRS.br (m3u4u)",ESPN FHD
 https://cr7v.short.gy/manoiTVOP2/spnHD²/Index.m3u8
 #EXTINF:-1 group-title="Canais | ESPN" tvg-logo="https://i.imgur.com/ZAHnoPh.png" tvg-id="ESPN2BH.br (m3u4u)",ESPN 2 HD
-http://streamer.sattvacabo.com.br/ESPN2_HD/index.m3u8?token=TLGacFXd0gIXIuo2u8Zj7f4FE5J2vtgf
+https://cdn-sp2.satlabscloud.com.br/ESPN2_HD/index.m3u8?token=ulDZjn1kAAan1kzoXmUL1B84gijOI6v7
 #EXTINF:-1 group-title="Canais | ESPN" tvg-logo="https://i.imgur.com/VCPTlBD.png" tvg-id="São.Paulo/SP..ESPN.3.HD.br (src05)",ESPN 3 HD
-http://138.204.86.4:8080/ESPN3_HD/index.m3u8
+https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_3/index.m3u8
 #EXTINF:-1 group-title="Canais | ESPN" tvg-logo="https://i.imgur.com/ErWFVO3.png" tvg-id="ESPN4BH.br (m3u4u)",ESPN 4 HD
-http://45.162.64.114:80/ESPN_4/index.m3u8
+https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_4/index.m3u8
 #EXTINF:-1 group-title="Canais | ESPN" tvg-logo="https://i.imgur.com/ErWFVO3.png" tvg-id="São.Paulo/SP..ESPN.4.HD.br (src05)",ESPN 4 FHD
 http://streamer.sattvacabo.com.br/ESPN4_HD/index.m3u8?token=TLGacFXd0gIXIuo2u8Zj7f4FE5J2vtgf
 #EXTINF:-1 group-title="Canais | ESPN" tvg-logo="https://i.imgur.com/Zz2VFpL.png" tvg-id="ESPN5SD.br (m3u4u)",ESPN 5 HD
-https://stream.s23-cloudfront-net.lat/8e8e8b142192ea65/espn5.m3u8
+https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_5/index.m3u8
 #EXTINF:-1 group-title="Canais | ESPN" tvg-logo="https://i.imgur.com/Zz2VFpL.png" tvg-id="ESPN6B.br (m3u4u)" grupo-title="Canais | ESPN",ESPN 6 HD
-http://hls1.sua.tv:80/live/espnextrafhd/s.m3u8
+https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_6/index.m3u8
 #EXTINF:-1 group-title="Canais | PREMIERE" tvg-logo="https://i.imgur.com/T6VmjYB.png" tvg-id="PFCLHD.br (m3u4u)",Premiere Clubes HD
 https://cr7v.short.gy/Pre1/ManoTV/index.m3u8
 #EXTINF:-1 group-title="Canais | PREMIERE" tvg-logo="https://i.imgur.com/T6VmjYB.png" tvg-id="Premiere Clubes HD",Premiere Clubes HD²
@@ -253,6 +257,8 @@ https://cr7v.short.gy/mano3/testchamaWhats75991634025.m3u8
 http://202555.halfa.win:80/streamyou/202555/34
 #EXTINF:-1 group-title="ao vivo | PPV ESPORTES" tvg-logo="https://i.imgur.com/o6c9F5J.png" tvg-id="",SportyNet
 https://cr7v.short.gy/live/JOGOO8/Index.m3u8
+#EXTINF:-1 group-title="Canais | ESPORTES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a4/Logo-xsports-ago-2025.png" tvg-id="",X SPORTS BRASIL
+http://tv.mapfibra.com.br:8555/live/10823/123456/309.m3u8
 #EXTINF:-1 group-title="Canais | ESPORTES" tvg-logo="https://i.imgur.com/LSZ5VKi.png" tvg-id="BAND SPORTS",Band Sports HD
 http://185.152.67.187:14474/
 #EXTINF:-1 group-title="Canais | ESPORTES" tvg-logo="https://i.imgur.com/LSZ5VKi.png" tvg-id="BAND SPORTS",Band Sports HD²
@@ -264,7 +270,7 @@ https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u
 #EXTINF:-1 group-title="Canais | ESPORTES" tvg-logo="https://i.imgur.com/TnHuVPZ.png" tvg-id="Ge TV HD",Ge TV HD (SamsungTV)
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8
 #EXTINF:-1 group-title="Canais | ESPORTES" tvg-logo="https://i.imgur.com/oJJ8AAI.png" tvg-id="Cazé TV",Cazé TV HD
-https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/720p-cc/index.m3u8
+https://cdn-sp2.satlabscloud.com.br/CAZE_TV/index.m3u8?token=ulDZjn1kAAan1kzoXmUL1B84gijOI6v7
 #EXTINF:-1 group-title="Canais | ESPORTES" tvg-logo="https://i.imgur.com/oJJ8AAI.png" tvg-id="Cazé TV",Cazé TV FHD
 https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/1080p-cc/index.m3u8
 #EXTINF:-1 group-title="Canais | ESPORTES" tvg-logo="https://i.imgur.com/oJJ8AAI.png" tvg-id="Cazé TV",Cazé TV YT
@@ -435,6 +441,10 @@ http://15.235.9.200:14885/
 http://15.235.9.200:14888/
 #EXTINF:-1 group-title="Canais | ANIMES & GEEK" tvg-logo="https://i.imgur.com/BatygW5.png" tvg-id="",,🔴 Os Simpsons 24h
 http://15.235.9.200:14984/
+#EXTINF:-1 group-title="Canais | INFANTIL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/10/Chespirito.png?utm_source=chatgpt.com" tvg-id="",CHESPIRITO
+http://tv.mapfibra.com.br:8555/live/10823/123456/306.m3u8
+#EXTINF:-1 group-title="Canais | INFANTIL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Boxkidstv.png" tvg-id="",BOXKIDS TV
+http://tv.mapfibra.com.br:8555/live/10823/123456/345.m3u8
 #EXTINF:-1 group-title="Canais | INFANTIL" tvg-logo="https://imgur.com/3AbUT8O.png" tvg-id="",XTREME TV
 https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8
 #EXTINF:-1 group-title="Canais | INFANTIL" tvg-logo="https://raw.githubusercontent.com/mariosanthos/arquivos/main/clouding.png" tvg-id="",Clouding
