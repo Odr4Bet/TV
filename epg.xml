@@ -174,8 +174,9 @@
     <display-name>Telecine Fun HD</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s78314_gray_360w_270h.png?v=d8e344874aa1d01421b6" />
   </channel>
-  <channel id="São.Paulo/SP..AMC.HD.br">
+  <channel id="AMCBRHD.br (m3u4u)">
     <display-name>AMC HD</display-name>
+    <icon src="https://logos.json.schedulesdirect.org/stationLogos/s99628_gray_360w_270h.png?v=d8e344874aa1d01421b6" />
   </channel>
   <channel id="SONYHDB.br">
     <display-name>Sony Channel HD</display-name>
@@ -325,6 +326,473 @@
   <channel id="Multishow.br (src05)">
     <display-name>MULTISHOW</display-name>
   </channel>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261210234100 +0000" stop="20261211002700 +0000">
+    <title lang="pt">Histórias Animais</title>
+    <desc lang="pt">O biólogo e cinegrafista João Paulo Krajewski viajará para filmar os animais mais incríveis da terra, para compreender a verdadeira essência da vida.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211002700 +0000" stop="20261211011300 +0000">
+    <title lang="pt">Na Trilha dos Elefantes</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211011300 +0000" stop="20261211015900 +0000">
+    <title lang="pt">Na Trilha dos Elefantes</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211015900 +0000" stop="20261211024500 +0000">
+    <title lang="pt">Na Trilha dos Elefantes</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211024500 +0000" stop="20261211033100 +0000">
+    <title lang="pt">Extinto ou Não?</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211033100 +0000" stop="20261211041800 +0000">
+    <title lang="pt">O Aquário</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211041800 +0000" stop="20261211050500 +0000">
+    <title lang="pt">Histórias Animais</title>
+    <desc lang="pt">O biólogo e cinegrafista João Paulo Krajewski viajará para filmar os animais mais incríveis da terra, para compreender a verdadeira essência da vida.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211050500 +0000" stop="20261211055200 +0000">
+    <title lang="pt">Na Trilha dos Elefantes</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211055200 +0000" stop="20261211063900 +0000">
+    <title lang="pt">Na Trilha dos Elefantes</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211063900 +0000" stop="20261211072600 +0000">
+    <title lang="pt">Na Trilha dos Elefantes</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211072600 +0000" stop="20261211081300 +0000">
+    <title lang="pt">Patrulheiros da Natureza</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211081300 +0000" stop="20261211090000 +0000">
+    <title lang="pt">Patrulheiros da Natureza</title>
+    <desc lang="pt">Os patrulheiros fazem se envolvem numa perseguição noturna em alta velocidade. Mike Boone investiga disparos que ameaçam animais e propriedades.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211090000 +0000" stop="20261211094700 +0000">
+    <title lang="pt">Bichos Malcriados</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211094700 +0000" stop="20261211103400 +0000">
+    <title lang="pt">Criaturas Misteriosas Com Forrest Galante</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211103400 +0000" stop="20261211112100 +0000">
+    <title lang="pt">Dodo Heroes: Resgate Sem Fronteiras</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211112100 +0000" stop="20261211120800 +0000">
+    <title lang="pt">Dodo Heroes: Resgate Sem Fronteiras</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211120800 +0000" stop="20261211125500 +0000">
+    <title lang="pt">Dodo Heroes: Resgate Sem Fronteiras</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211125500 +0000" stop="20261211134200 +0000">
+    <title lang="pt">Resgate no Everest</title>
+    <desc lang="pt">Resgatistas sherpas ajudam Jeff Evans e sua equipe a transportar alpinistas incapacitados da Zona da Morte até os helicópteros, incluindo dois sherpas cegos pela neve e um eslovaco que seguiu uma rota perigosa até o topo.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211134200 +0000" stop="20261211142900 +0000">
+    <title lang="pt">Patrulheiros da Natureza</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211142900 +0000" stop="20261211151500 +0000">
+    <title lang="pt">Patrulheiros da Natureza</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211151500 +0000" stop="20261211160100 +0000">
+    <title lang="pt">Extinto ou Não?</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211160100 +0000" stop="20261211164700 +0000">
+    <title lang="pt">O Aquário</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211164700 +0000" stop="20261211173300 +0000">
+    <title lang="pt">Histórias Animais</title>
+    <desc lang="pt">O biólogo e cinegrafista João Paulo Krajewski viajará para filmar os animais mais incríveis da terra, para compreender a verdadeira essência da vida.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211173300 +0000" stop="20261211181900 +0000">
+    <title lang="pt">Na Trilha dos Elefantes</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211181900 +0000" stop="20261211190500 +0000">
+    <title lang="pt">Na Trilha dos Elefantes</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211190500 +0000" stop="20261211195100 +0000">
+    <title lang="pt">Na Trilha dos Elefantes</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211195100 +0000" stop="20261211203700 +0000">
+    <title lang="pt">Perdido no México</title>
+    <desc lang="pt">Uma nova aventura começa para Frank, mas antes de partir para o Caribe, ele decide ir a Dresden, uma cidade alemã que esconde em sua Biblioteca Nacional o códice maia de mais de dois mil anos de idade.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211203700 +0000" stop="20261211212300 +0000">
+    <title lang="pt">O Vínculo</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211212300 +0000" stop="20261211220900 +0000">
+    <title lang="pt">A Família Irwin</title>
+    <sub-title lang="pt">Mordidas Extras</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211220900 +0000" stop="20261211225500 +0000">
+    <title lang="pt">Bichos Malcriados</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211225500 +0000" stop="20261211234100 +0000">
+    <title lang="pt">Dra. Dee: Veterinária do Alasca</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261211234100 +0000" stop="20261212002700 +0000">
+    <title lang="pt">Dra. Dee: Veterinária do Alasca</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212002700 +0000" stop="20261212011300 +0000">
+    <title lang="pt">Dodo Heroes: Resgate Sem Fronteiras</title>
+    <desc lang="pt">Derrick Campana é especializada em projetar próteses e aparelhos ortopédicos para animais. Derrick vai ajudar Jabu, um elefante ferido de Botswana, com a primeira órtese de perna para elefante do mundo.</desc>
+    <category lang="pt">Reality Show</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212011300 +0000" stop="20261212015900 +0000">
+    <title lang="pt">México Selvagem</title>
+    <desc lang="pt">México, uma terra antiga, majestosa, cheia de diversidade e mistério. O país abriga uma vastidão de mares, desertos, selvas e criaturas únicas, que não são encontradas em nenhum outro lugar do mundo.</desc>
+    <category lang="pt">Ecologia</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212015900 +0000" stop="20261212024500 +0000">
+    <title lang="pt">Resgate no Everest</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212024500 +0000" stop="20261212033100 +0000">
+    <title lang="pt">Bichos Malcriados</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212033100 +0000" stop="20261212041800 +0000">
+    <title lang="pt">Dra. Dee: Veterinária do Alasca</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212041800 +0000" stop="20261212050500 +0000">
+    <title lang="pt">Dra. Dee: Veterinária do Alasca</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212050500 +0000" stop="20261212055200 +0000">
+    <title lang="pt">Dodo Heroes: Resgate Sem Fronteiras</title>
+    <desc lang="pt">Derrick Campana é especializada em projetar próteses e aparelhos ortopédicos para animais. Derrick vai ajudar Jabu, um elefante ferido de Botswana, com a primeira órtese de perna para elefante do mundo.</desc>
+    <category lang="pt">Reality Show</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212055200 +0000" stop="20261212063900 +0000">
+    <title lang="pt">México Selvagem</title>
+    <desc lang="pt">México, uma terra antiga, majestosa, cheia de diversidade e mistério. O país abriga uma vastidão de mares, desertos, selvas e criaturas únicas, que não são encontradas em nenhum outro lugar do mundo.</desc>
+    <category lang="pt">Ecologia</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212063900 +0000" stop="20261212072600 +0000">
+    <title lang="pt">Resgate no Everest</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212072600 +0000" stop="20261212081300 +0000">
+    <title lang="pt">Patrulheiros da Natureza</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212081300 +0000" stop="20261212083800 +0000">
+    <title lang="pt">Patrulheiros da Natureza</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212083800 +0000" stop="20261212090000 +0000">
+    <title lang="pt">Celebridade Animal</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212090000 +0000" stop="20261212094700 +0000">
+    <title lang="pt">Sobrevivendo ao Rio Sem Fim</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212094700 +0000" stop="20261212103400 +0000">
+    <title lang="pt">Força-Tarefa Animal</title>
+    <desc lang="pt">Rob e Dori tentam resgatar um cão acorrentado; Moose e Elle confrontam um homem acusado de maltratar seus cães. Brian e Amanda encontram um veterano sem-teto e seus dois cães.</desc>
+    <category lang="pt">Reality Show</category>
+    <rating>
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212103400 +0000" stop="20261212112100 +0000">
+    <title lang="pt">Veterinário das Montanhas</title>
+    <desc lang="pt">Um cachorro chamado Mac é levado às pressas após ser atropelado por um carro. A Dra. Amy realiza uma cirurgia em um cão chamado Rebel que foi empalado com uma vara.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212112100 +0000" stop="20261212120800 +0000">
+    <title lang="pt">Veterinário das Montanhas</title>
+    <desc lang="pt">Coco, a francesa, precisa da ajuda do Dr. Jeff para remover um grande caroço de seu rosto. A técnica veterinária Christine enfrenta seu medo de pássaros enquanto ajuda pombos em Rocky Mountain Adventures.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212120800 +0000" stop="20261212125500 +0000">
+    <title lang="pt">Extinto ou Não?</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212125500 +0000" stop="20261212134200 +0000">
+    <title lang="pt">Alasca: A Última Fronteira</title>
+    <desc lang="pt">Com a proximidade do inverno, Eivin e Eve saem para caçar cervos, um rito de passagem para o casal e a primeira caçada de seu filho, Findlay. Tela e Paul precisam tomar uma decisão difícil sobre uma amiga.</desc>
+    <category lang="pt">Reality Show</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212134200 +0000" stop="20261212142900 +0000">
+    <title lang="pt">Patrulheiros da Natureza</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212142900 +0000" stop="20261212151500 +0000">
+    <title lang="pt">Patrulheiros da Natureza</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212151500 +0000" stop="20261212160100 +0000">
+    <title lang="pt">Bichos Malcriados</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212160100 +0000" stop="20261212164700 +0000">
+    <title lang="pt">Dra. Dee: Veterinária do Alasca</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212164700 +0000" stop="20261212173300 +0000">
+    <title lang="pt">Dra. Dee: Veterinária do Alasca</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212173300 +0000" stop="20261212181900 +0000">
+    <title lang="pt">Dodo Heroes: Resgate Sem Fronteiras</title>
+    <desc lang="pt">Derrick Campana é especializada em projetar próteses e aparelhos ortopédicos para animais. Derrick vai ajudar Jabu, um elefante ferido de Botswana, com a primeira órtese de perna para elefante do mundo.</desc>
+    <category lang="pt">Reality Show</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212181900 +0000" stop="20261212190500 +0000">
+    <title lang="pt">México Selvagem</title>
+    <desc lang="pt">México, uma terra antiga, majestosa, cheia de diversidade e mistério. O país abriga uma vastidão de mares, desertos, selvas e criaturas únicas, que não são encontradas em nenhum outro lugar do mundo.</desc>
+    <category lang="pt">Ecologia</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212190500 +0000" stop="20261212195100 +0000">
+    <title lang="pt">Resgate no Everest</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212195100 +0000" stop="20261212203700 +0000">
+    <title lang="pt">Extinto ou Não?</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212203700 +0000" stop="20261212212300 +0000">
+    <title lang="pt">O Aquário</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212212300 +0000" stop="20261212220900 +0000">
+    <title lang="pt">Histórias Animais</title>
+    <desc lang="pt">O biólogo e cinegrafista João Paulo Krajewski viajará para filmar os animais mais incríveis da terra, para compreender a verdadeira essência da vida.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212220900 +0000" stop="20261212225500 +0000">
+    <title lang="pt">Sobrevivendo ao Rio Sem Fim</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212225500 +0000" stop="20261212234100 +0000">
+    <title lang="pt">Força-Tarefa Animal</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261212234100 +0000" stop="20261213002700 +0000">
+    <title lang="pt">Veterinário das Montanhas</title>
+    <desc lang="pt">Coco, a francesa, precisa da ajuda do Dr. Jeff para remover um grande caroço de seu rosto. A técnica veterinária Christine enfrenta seu medo de pássaros enquanto ajuda pombos em Rocky Mountain Adventures.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213002700 +0000" stop="20261213011300 +0000">
+    <title lang="pt">Veterinário das Montanhas</title>
+    <desc lang="pt">Dr. Jeff descobre uma grande massa em um adorável cão. Dr. Don ajuda Kelly, a técnica veterinária, com o nariz de seu cachorro danificado pelo sol, enquanto Dr. Baier e Hector unem forças para tratar bisões selvagens.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213011300 +0000" stop="20261213015900 +0000">
+    <title lang="pt">O Tigre Siberiano</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213015900 +0000" stop="20261213024500 +0000">
+    <title lang="pt">Alasca: A Última Fronteira</title>
+    <desc lang="pt">Os Kilchers se divertem fabricando os próprios presentes de Natal. Otto e Charlotte constroem um trenó.</desc>
+    <category lang="pt">Reality Show</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213024500 +0000" stop="20261213033100 +0000">
+    <title lang="pt">Sobrevivendo ao Rio Sem Fim</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213033100 +0000" stop="20261213041800 +0000">
+    <title lang="pt">Força-Tarefa Animal</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213041800 +0000" stop="20261213050500 +0000">
+    <title lang="pt">Veterinário das Montanhas</title>
+    <desc lang="pt">Coco, a francesa, precisa da ajuda do Dr. Jeff para remover um grande caroço de seu rosto. A técnica veterinária Christine enfrenta seu medo de pássaros enquanto ajuda pombos em Rocky Mountain Adventures.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213050500 +0000" stop="20261213055200 +0000">
+    <title lang="pt">Veterinário das Montanhas</title>
+    <desc lang="pt">Dr. Jeff descobre uma grande massa em um adorável cão. Dr. Don ajuda Kelly, a técnica veterinária, com o nariz de seu cachorro danificado pelo sol, enquanto Dr. Baier e Hector unem forças para tratar bisões selvagens.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213055200 +0000" stop="20261213063900 +0000">
+    <title lang="pt">O Tigre Siberiano</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213063900 +0000" stop="20261213072600 +0000">
+    <title lang="pt">Alasca: A Última Fronteira</title>
+    <desc lang="pt">Os Kilchers se divertem fabricando os próprios presentes de Natal. Otto e Charlotte constroem um trenó.</desc>
+    <category lang="pt">Reality Show</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213072600 +0000" stop="20261213081300 +0000">
+    <title lang="pt">Patrulheiros da Natureza</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213081300 +0000" stop="20261213083800 +0000">
+    <title lang="pt">Patrulheiros da Natureza</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213083800 +0000" stop="20261213090000 +0000">
+    <title lang="pt">Celebridade Animal</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213090000 +0000" stop="20261213094700 +0000">
+    <title lang="pt">Casas na Árvore</title>
+    <desc lang="pt">Um casal que adora cães sonha com uma casa na árvore que recupere a vista da montanha. Pete e sua equipe constroem um belo chalé repleto de deques e janelas enormes.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213094700 +0000" stop="20261213103400 +0000">
+    <title lang="pt">Casas na Árvore</title>
+    <desc lang="pt">Pete cria um refúgio para a lenda do basquete Shaquille O’Neal. A casa na árvore terá uma estrutura decagonal, com um pé-direito de 7,5 metros e uma escada com degraus extra-grandes para acomodar os pés de Shaquille.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213103400 +0000" stop="20261213112100 +0000">
+    <title lang="pt">Um Lar para Pets</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213112100 +0000" stop="20261213120800 +0000">
+    <title lang="pt">A Família Irwin</title>
+    <sub-title lang="pt">Mordidas Extras</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213120800 +0000" stop="20261213125500 +0000">
+    <title lang="pt">A Família Irwin</title>
+    <sub-title lang="pt">Mordidas Extras</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213125500 +0000" stop="20261213134200 +0000">
+    <title lang="pt">A Família Irwin</title>
+    <sub-title lang="pt">Mordidas Extras</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213134200 +0000" stop="20261213142900 +0000">
+    <title lang="pt">Patrulheiros da Natureza</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213142900 +0000" stop="20261213151500 +0000">
+    <title lang="pt">Patrulheiros da Natureza</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213151500 +0000" stop="20261213160100 +0000">
+    <title lang="pt">Sobrevivendo ao Rio Sem Fim</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213160100 +0000" stop="20261213164700 +0000">
+    <title lang="pt">Força-Tarefa Animal</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213164700 +0000" stop="20261213173300 +0000">
+    <title lang="pt">Veterinário das Montanhas</title>
+    <desc lang="pt">Coco, a francesa, precisa da ajuda do Dr. Jeff para remover um grande caroço de seu rosto. A técnica veterinária Christine enfrenta seu medo de pássaros enquanto ajuda pombos em Rocky Mountain Adventures.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213173300 +0000" stop="20261213181900 +0000">
+    <title lang="pt">Veterinário das Montanhas</title>
+    <desc lang="pt">Dr. Jeff descobre uma grande massa em um adorável cão. Dr. Don ajuda Kelly, a técnica veterinária, com o nariz de seu cachorro danificado pelo sol, enquanto Dr. Baier e Hector unem forças para tratar bisões selvagens.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213181900 +0000" stop="20261213190500 +0000">
+    <title lang="pt">O Tigre Siberiano</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213190500 +0000" stop="20261213195100 +0000">
+    <title lang="pt">Alasca: A Última Fronteira</title>
+    <desc lang="pt">Os Kilchers se divertem fabricando os próprios presentes de Natal. Otto e Charlotte constroem um trenó.</desc>
+    <category lang="pt">Reality Show</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213195100 +0000" stop="20261213203700 +0000">
+    <title lang="pt">Bichos Malcriados</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213203700 +0000" stop="20261213212300 +0000">
+    <title lang="pt">Dra. Dee: Veterinária do Alasca</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213212300 +0000" stop="20261213220900 +0000">
+    <title lang="pt">Dra. Dee: Veterinária do Alasca</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213220900 +0000" stop="20261213223200 +0000">
+    <title lang="pt">Florestas Animais</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213223200 +0000" stop="20261213225500 +0000">
+    <title lang="pt">Florestas Animais</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213225500 +0000" stop="20261213231800 +0000">
+    <title lang="pt">Vida No Azul</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213231800 +0000" stop="20261213234100 +0000">
+    <title lang="pt">Vida No Azul</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261213234100 +0000" stop="20261214002700 +0000">
+    <title lang="pt">Histórias Animais</title>
+    <desc lang="pt">O biólogo e cinegrafista João Paulo Krajewski viajará para filmar os animais mais incríveis da terra, para compreender a verdadeira essência da vida.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261214002700 +0000" stop="20261214005000 +0000">
+    <title lang="pt">Florestas Das Águas</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261214005000 +0000" stop="20261214011300 +0000">
+    <title lang="pt">Florestas Das Águas</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261214011300 +0000" stop="20261214013600 +0000">
+    <title lang="pt">Vida No Azul</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261214013600 +0000" stop="20261214015900 +0000">
+    <title lang="pt">Vida No Azul</title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261214015900 +0000" stop="20261214024500 +0000">
+    <title lang="pt">A Família Irwin</title>
+    <sub-title lang="pt">Mordidas Extras</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..Animal.Planet.HD.br (src05)" start="20261214024500 +0000" stop="20261214033100 +0000">
+    <title lang="pt">Casas na Árvore</title>
+    <desc lang="pt">Pete cria um refúgio para a lenda do basquete Shaquille O’Neal. A casa na árvore terá uma estrutura decagonal, com um pé-direito de 7,5 metros e uma escada com degraus extra-grandes para acomodar os pés de Shaquille.</desc>
+    <category lang="pt">Documentário</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
   <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261210223000 +0000" stop="20261211010000 +0000">
     <title lang="pt">VT - NHL: Detroit Red Wings x New Jersey Devils</title>
     <desc lang="pt">A NHL é o principal campeonato de hóquei no gelo do mundo. Grandes equipes americanas e canadenses, também recheadas de estrelas europeias, disputam o concorrido título da Stanley Cup.</desc>
@@ -554,6 +1022,336 @@
     <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
     <episode-num system="onscreen">S82 E347</episode-num>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261213060000 +0000" stop="20261213070000 +0000">
+    <title lang="pt">Sportscenter Americano - Ao Vivo</title>
+    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
+    <episode-num system="onscreen">S83 E347</episode-num>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261213070000 +0000" stop="20261213090000 +0000">
+    <title lang="pt">NCAA Women's Soccer Championship</title>
+    <desc lang="pt">Reúne as melhores equipes de futebol da D1 da NCAA.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001247057_epg.jpg" />
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261213090000 +0000" stop="20261213110000 +0000">
+    <title lang="pt">NCAA Women's Soccer Championship</title>
+    <desc lang="pt">Reúne as melhores equipes de futebol da D1 da NCAA.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001247057_epg.jpg" />
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261213110000 +0000" stop="20261213120000 +0000">
+    <title lang="pt">Ecos da Libertadores</title>
+    <desc lang="pt">Programas especiais com o melhor conteúdo dos canais ESPN. Entrevistas e matérias especiais feitas pelo melhor time do canal que mais entende de esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001052198_epg.jpg" />
+    <rating>
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261213120000 +0000" stop="20261213130000 +0000">
+    <title lang="pt">Sportscenter Americano - Ao Vivo</title>
+    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
+    <episode-num system="onscreen">S89 E347</episode-num>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261213130000 +0000" stop="20261213150000 +0000">
+    <title lang="pt">VT - Tênis: Next Gen ATP Finals</title>
+    <desc lang="pt">O ATP Masters 1000 é a mais importante série do tênis masculino depois dos quatro Grand Slams. Os principais tenistas do mundo se enfrentam em nove torneios ao longo do ano na Europa, Ásia e América do Norte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001249343_epg.jpg" />
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261213150000 +0000" stop="20261213160000 +0000">
+    <title lang="pt">Bola da Vez</title>
+    <desc lang="pt">O principal programa de entrevistas dos canais ESPN recebe grandes nomes do esporte nacional e internacional, que respondem às perguntas da bancada de entrevistadores.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000073187_epg.jpg" />
+    <episode-num system="onscreen">S82 E347</episode-num>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261213160000 +0000" stop="20261213180000 +0000">
+    <title lang="pt">Tênis: Next Gen ATP Finals - Ao Vivo</title>
+    <desc lang="pt">O ATP Masters 1000 é a mais importante série do tênis masculino depois dos quatro Grand Slams. Os principais tenistas do mundo se enfrentam em nove torneios ao longo do ano na Europa, Ásia e América do Norte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001249271_epg.jpg" />
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261213180000 +0000" stop="20261213202500 +0000">
+    <title lang="pt">VT - NBA: New York Knicks x Miami Heat</title>
+    <desc lang="pt">As estrelas do basquete mostram suas habilidades na melhor liga do mundo. Jogos incríveis com emoção garantida.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000256234_epg.jpg" />
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261213202500 +0000" stop="20261213223000 +0000">
+    <title lang="pt">Estados Unidos x Jamaica - Ao Vivo</title>
+    <desc lang="pt">A melhor programação de futebol está nos canais ESPN. Acompanhe, durante toda a temporada, partidas amistosas entre equipes do mundo inteiro.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631075_epg.jpg" />
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261213223000 +0000" stop="20261214010000 +0000">
+    <title lang="pt">VT - NBA: Memphis Grizzlies x Milwaukee Bucks</title>
+    <desc lang="pt">A ESPN tem a melhor cobertura da NBA, a mais importante liga de basquete do mundo. Toda semana, as maiores estrelas do esporte se enfrentam em duelos emocionantes.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001277378_epg.jpg" />
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261214010000 +0000" stop="20261214013000 +0000">
+    <title lang="pt">NBA Action</title>
+    <desc lang="pt">Notícias e destaques da liga de basquete mais importante do planeta. Os jogadores, as partidas e tudo o que você precisa saber sobre o mundo da NBA.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000096600_epg.jpg" />
+    <episode-num system="onscreen">S22 E347</episode-num>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261214013000 +0000" stop="20261214033000 +0000">
+    <title lang="pt">VT - FC Groningen x Feyenoord</title>
+    <desc lang="pt">FC Groningen e Feyenoord jogam pela 16ª rodada do Primeiro Turno do Campeonato Eredivisie.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631105_epg.jpg" />
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261214033000 +0000" stop="20261214040000 +0000">
+    <title lang="pt">F1: The Inside Line</title>
+    <desc lang="pt">Seja bem-vindo ao mundo da principal categoria do automobilismo mundial. Acompanhe os bastidores, as principais notícias e o debate sobre as principais questões que envolvem o badalado e milionário circo da Fórmula 1.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000368514_epg.jpg" />
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261214040000 +0000" stop="20261214043000 +0000">
+    <title lang="pt">Sportscenter Americano - Ao Vivo</title>
+    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
+    <episode-num system="onscreen">S81 E348</episode-num>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.3.HD.br (src05)" start="20261214043000 +0000" stop="20261214060000 +0000">
+    <title lang="pt">Sportscenter Americano com Scott Van Pelt - Ao Vivo</title>
+    <desc lang="pt">Comandado por Scott Van Pelt, o SC Americano traz muito carisma e bom humor com as análises e cobertura mais completa das principais ligar que rolam nos Estados Unidos.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
+    <episode-num system="onscreen">S81 E348</episode-num>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261211000000 +0000" stop="20261211020000 +0000">
+    <title lang="pt">VT</title>
+    <sub-title lang="pt">Manchester United x Coventry City</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261211020000 +0000" stop="20261211043000 +0000">
+    <title lang="pt">VT</title>
+    <sub-title lang="pt">Atlético-MG x Boca Juniors</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261211043000 +0000" stop="20261211063000 +0000">
+    <title lang="pt">VT</title>
+    <sub-title lang="pt">Frosinone x Internazionale</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261211063000 +0000" stop="20261211073000 +0000">
+    <title lang="pt">Ecos da Libertadores</title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261211073000 +0000" stop="20261211100000 +0000">
+    <title lang="pt">VT</title>
+    <sub-title lang="pt">ESPN Knockout: David Benavidez x Michal Cieslak</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261211100000 +0000" stop="20261211110000 +0000">
+    <title lang="pt">Resenha: Rômulo</title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261211110000 +0000" stop="20261211130000 +0000">
+    <title lang="pt">VT</title>
+    <sub-title lang="pt">Basquete Universitário Feminino: Uconn x Notre Dame</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261211130000 +0000" stop="20261211153000 +0000">
+    <title lang="pt">VT</title>
+    <sub-title lang="pt">Atlético-MG x Boca Juniors</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261211153000 +0000" stop="20261211173000 +0000">
+    <title lang="pt">VT</title>
+    <sub-title lang="pt">Juventus x Udinese</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261211173000 +0000" stop="20261211193500 +0000">
+    <title lang="pt">VT</title>
+    <sub-title lang="pt">Leicester x Sheffield Wednesday</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261211193500 +0000" stop="20261211214500 +0000">
+    <title lang="pt">Udinese x Frosinone</title>
+    <sub-title lang="pt">Ao Vivo</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261211214500 +0000" stop="20261211220000 +0000">
+    <title lang="pt">Momento ESPN</title>
+    <desc lang="pt">Programas especiais com o melhor conteúdo dos canais ESPN. Entrevistas e matérias especiais feitas pelo melhor time do canal que mais entende de esporte.</desc>
+    <category lang="pt">Esportivo</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261211220000 +0000" stop="20261211223000 +0000">
+    <title lang="pt">Premier League Stories</title>
+    <desc lang="pt">Um panorama completo sobre a Premier League ao redor do mundo. As últimas notícias, entrevistas, curiosidades e histórias sobre a paixão do torcedor pelo futebol inglês.</desc>
+    <category lang="pt">Esportivo</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261211223000 +0000" stop="20261211230000 +0000">
+    <title lang="pt">Inside Serie A</title>
+    <desc lang="pt">Um programa para conhecer a fundo a primeira divisão do futebol italiano e saber tudo sobre cada rodada: histórias, entrevistas, estatísticas, curiosidades e muito mais!</desc>
+    <category lang="pt">Esportivo</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261211230000 +0000" stop="20261212000000 +0000">
+    <title lang="pt">Ecos da Libertadores</title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212000000 +0000" stop="20261212004500 +0000">
+    <title lang="pt">Especial Indy: Por Dentro do Final Mais Dramático da História das 500 Milhas de Indianápolis</title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212004500 +0000" stop="20261212010000 +0000">
+    <title lang="pt">Especial Indy: O Agente Livre Mais Cobiçado da IndyCar</title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212010000 +0000" stop="20261212040000 +0000">
+    <title lang="pt">ESPN Knockout</title>
+    <sub-title lang="pt">Ao Vivo</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212040000 +0000" stop="20261212050000 +0000">
+    <title lang="pt">Ecos do Tênis 2026</title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212050000 +0000" stop="20261212053000 +0000">
+    <title lang="pt">Show da Rodada da Premier League</title>
+    <desc lang="pt">Fique por dentro de tudo o que aconteceu na última rodada da Premier League, o Campeonato Inglês de futebol. Todos os gols e os principais lances da liga mais assistida ao redor do mundo.</desc>
+    <category lang="pt">Esportivo</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212053000 +0000" stop="20261212060000 +0000">
+    <title lang="pt">Show da Rodada do Campeonato Italiano</title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212060000 +0000" stop="20261212063000 +0000">
+    <title lang="pt">Show da Rodada da EFL</title>
+    <desc lang="pt">Assista a todos os destaques de todas as partidas da rodada da 2ª Divisão do futebol da Inglaterra.</desc>
+    <category lang="pt">Esportivo</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212063000 +0000" stop="20261212070000 +0000">
+    <title lang="pt">Premier League Stories</title>
+    <desc lang="pt">Um panorama completo sobre a Premier League ao redor do mundo. As últimas notícias, entrevistas, curiosidades e histórias sobre a paixão do torcedor pelo futebol inglês.</desc>
+    <category lang="pt">Esportivo</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212070000 +0000" stop="20261212073000 +0000">
+    <title lang="pt">Inside Serie A</title>
+    <desc lang="pt">Um programa para conhecer a fundo a primeira divisão do futebol italiano e saber tudo sobre cada rodada: histórias, entrevistas, estatísticas, curiosidades e muito mais!</desc>
+    <category lang="pt">Esportivo</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212073000 +0000" stop="20261212080000 +0000">
+    <title lang="pt">F1: The Inside Line</title>
+    <desc lang="pt">Seja bem-vindo ao mundo da principal categoria do automobilismo mundial. Acompanhe os bastidores, as principais notícias e o debate sobre as principais questões que envolvem o badalado e milionário circo da Fórmula 1.</desc>
+    <category lang="pt">Automobilismo</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212080000 +0000" stop="20261212100000 +0000">
+    <title lang="pt">VT</title>
+    <sub-title lang="pt">Al-Hilal x Al Ain</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212100000 +0000" stop="20261212110000 +0000">
+    <title lang="pt">Resenha</title>
+    <desc lang="pt">Resenha com jogadores e ex-jogadores de futebol em um ambiente descontraído e cheio de histórias imperdíveis.</desc>
+    <category lang="pt">Esportivo</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212110000 +0000" stop="20261212120000 +0000">
+    <title lang="pt">Ecos do Tênis 2026</title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212120000 +0000" stop="20261212130000 +0000">
+    <title lang="pt">Ecos da Libertadores</title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212130000 +0000" stop="20261212145000 +0000">
+    <title lang="pt">VT</title>
+    <sub-title lang="pt">Udinese x Frosinone</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212145000 +0000" stop="20261212165500 +0000">
+    <title lang="pt">Fulham x Brentford</title>
+    <sub-title lang="pt">Ao Vivo</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212165500 +0000" stop="20261212190000 +0000">
+    <title lang="pt">Lecce x Sassuolo</title>
+    <sub-title lang="pt">Ao Vivo</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212190000 +0000" stop="20261212202500 +0000">
+    <title lang="pt">Especial: Vozes da Saudade</title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212202500 +0000" stop="20261212223000 +0000">
+    <title lang="pt">Gil Vicente x Sporting</title>
+    <sub-title lang="pt">Ao Vivo</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212223000 +0000" stop="20261212230000 +0000">
+    <title lang="pt">Premier League Stories</title>
+    <desc lang="pt">Um panorama completo sobre a Premier League ao redor do mundo. As últimas notícias, entrevistas, curiosidades e histórias sobre a paixão do torcedor pelo futebol inglês.</desc>
+    <category lang="pt">Esportivo</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261212230000 +0000" stop="20261213010000 +0000">
+    <title lang="pt">Campeonato Argentino</title>
+    <sub-title lang="pt">Ao Vivo</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261213010000 +0000" stop="20261213020000 +0000">
+    <title lang="pt">Mina de Passe</title>
+    <desc lang="pt">O Mina de Passe chegou para ficar. Toda sexta-feira, às 21h, teremos a nossa mesa redonda sobre futebol feminino nacional. Inclusive Seleção Brasileira, claro! E vamos acompanhar de perto o crescimento da modalidade no país.</desc>
+    <category lang="pt">Esportivo</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261213020000 +0000" stop="20261213060000 +0000">
+    <title lang="pt">ESPN Knockout: Erislandy Lara x Tim Tszyu</title>
+    <sub-title lang="pt">Ao Vivo</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261213060000 +0000" stop="20261213080000 +0000">
+    <title lang="pt">VT</title>
+    <sub-title lang="pt">Liverpool x Leeds</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261213080000 +0000" stop="20261213100000 +0000">
+    <title lang="pt">VT</title>
+    <sub-title lang="pt">Fulham x Brentford</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261213100000 +0000" stop="20261213115000 +0000">
+    <title lang="pt">VT</title>
+    <sub-title lang="pt">Como x Bologna</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261213115000 +0000" stop="20261213125000 +0000">
+    <title lang="pt">Bola da Vez</title>
+    <desc lang="pt">Grandes personalidades são colocadas no "paredão" pelos jornalistas da ESPN. O principal programa de entrevista dos canais ESPN recebe grandes nomes do esporte nacional e internacional para encarar as perguntas da bancada de entre.</desc>
+    <category lang="pt">Esportivo</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261213125000 +0000" stop="20261213132000 +0000">
+    <title lang="pt">Clássicos ESPN</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <category lang="pt">Diversos</category>
+    <rating>
+      <value>5</value>
+    </rating>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261213132000 +0000" stop="20261213135000 +0000">
+    <title lang="pt">Especial</title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261213135000 +0000" stop="20261213155500 +0000">
+    <title lang="pt">Sunderland x Nottingham Forest</title>
+    <sub-title lang="pt">Ao Vivo</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261213155500 +0000" stop="20261213180000 +0000">
+    <title lang="pt">Fenerbahce x Trabzonspor</title>
+    <sub-title lang="pt">Ao Vivo</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261213180000 +0000" stop="20261214003000 +0000">
+    <title lang="pt">NFL Redzone</title>
+    <sub-title lang="pt">Ao Vivo</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261214003000 +0000" stop="20261214023000 +0000">
+    <title lang="pt">VT</title>
+    <sub-title lang="pt">Napoli x Milan</sub-title>
+  </programme>
+  <programme channel="São.Paulo/SP..ESPN.4.HD.br (src05)" start="20261214023000 +0000" stop="20261214030000 +0000">
+    <title lang="pt">Inside Serie A</title>
+    <desc lang="pt">Um programa para conhecer a fundo a primeira divisão do futebol italiano e saber tudo sobre cada rodada: histórias, entrevistas, estatísticas, curiosidades e muito mais!</desc>
+    <category lang="pt">Esportivo</category>
+    <rating>
+      <value>5</value>
+    </rating>
   </programme>
   <programme channel="Sony.Movies.Brazil.br" start="20261211000000 +0000" stop="20261211014000 +0000">
     <title lang="pt">Cinderela Pop</title>
@@ -972,6 +1770,195 @@
       <value>R</value>
     </rating>
   </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261213070000 +0000" stop="20261213073000 +0000">
+    <title lang="en">Designing Women</title>
+    <sub-title lang="en">Viva Las Vegas</sub-title>
+    <desc lang="en">Anthony vai para Las Vegas para esquecer Vanessa e se casa com uma dançarina.</desc>
+    <category lang="en">Series</category>
+    <icon src="http://dtil.tmsimg.com/assets/p184119_b_h10_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S7 E6 P1/2</episode-num>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261213073000 +0000" stop="20261213080000 +0000">
+    <title lang="en">Designing Women</title>
+    <sub-title lang="en">Fools Rush In</sub-title>
+    <desc lang="en">Desesperado, Anthony inventa vários esquemas para se livrar de seu casamento precipitado.</desc>
+    <category lang="en">Series</category>
+    <icon src="http://dtil.tmsimg.com/assets/p184119_b_h10_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S7 E7 P2/2</episode-num>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261213080000 +0000" stop="20261213083000 +0000">
+    <title lang="en">Designing Women</title>
+    <sub-title lang="en">Love Letters</sub-title>
+    <desc lang="en">B.J. encontra cartas de amor de outra mulher no cofre de seu falecido marido.</desc>
+    <category lang="en">Series</category>
+    <icon src="http://dtil.tmsimg.com/assets/p184119_b_h10_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S7 E8</episode-num>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261213083000 +0000" stop="20261213090000 +0000">
+    <title lang="en">Designing Women</title>
+    <sub-title lang="en">The Vision Thing</sub-title>
+    <desc lang="en">Anthony se pergunta se cometeu um erro ao se casar com Etienne; as mulheres dão um chá de cozinha.</desc>
+    <category lang="en">Series</category>
+    <icon src="http://dtil.tmsimg.com/assets/p184119_b_h10_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S7 E9</episode-num>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261213090000 +0000" stop="20261213093000 +0000">
+    <title lang="en">Designing Women</title>
+    <sub-title lang="en">Trial and Error</sub-title>
+    <desc lang="en">Anthony concorda em testemunhar no tribunal em favor de Mary Jo e se torna seu consultor jurídico.</desc>
+    <category lang="en">Series</category>
+    <icon src="http://dtil.tmsimg.com/assets/p184119_b_h10_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S7 E10</episode-num>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261213093000 +0000" stop="20261213100500 +0000">
+    <title lang="en">Future Man</title>
+    <sub-title lang="en">A Fuel's Errand</sub-title>
+    <desc lang="en">Após desastrosa tentativa de assassinar o Dr. Kronish, Josh é expulso da missão. Mas o dispositivo para viajar no tempo dá defeito e Josh oferece um trato: ele consegue o combustível, se ele puder voltar para a equipe.</desc>
+    <category lang="en">Series</category>
+    <icon src="http://dtil.tmsimg.com/assets/p14432013_b_h8_ae.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E4</episode-num>
+    <rating>
+      <value>TVMA</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261213100500 +0000" stop="20261213104500 +0000">
+    <title lang="en">Future Man</title>
+    <sub-title lang="en">Justice Desserts</sub-title>
+    <desc lang="en">Tiger, Wolf e Josh trabalham para desmascarar o Biotics secreto na festa de Natal de Kronish Labs; Josh se aproxima do colega de trabalho Jeri, enquanto ela o ajuda a evitar o policial obcecado.</desc>
+    <category lang="en">Series</category>
+    <icon src="http://dtil.tmsimg.com/assets/p14432013_b_h8_ae.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E5</episode-num>
+    <rating>
+      <value>TVMA</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261213104500 +0000" stop="20261213112000 +0000">
+    <title lang="en">Loudermilk</title>
+    <sub-title lang="en">Highway 10 Revisited</sub-title>
+    <desc lang="en">Loudermilk, Ben e Claire vão à Nova Orleans para invadir um casamento.</desc>
+    <category lang="en">Series</category>
+    <icon src="http://dtil.tmsimg.com/assets/p18061567_b_h10_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E9</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261213112000 +0000" stop="20261213115500 +0000">
+    <title lang="en">Loudermilk</title>
+    <sub-title lang="en">Bourbon Street</sub-title>
+    <desc lang="en">Loudermilk retorna a Seattle e toma uma decisão sobre sua vida.</desc>
+    <category lang="en">Series</category>
+    <icon src="http://dtil.tmsimg.com/assets/p18061567_b_h10_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E10</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261213115500 +0000" stop="20261213132000 +0000">
+    <title lang="pt">O Pequeno Stuart Little</title>
+    <desc lang="pt">Os Little vão a um orfanato para adotar um novo membro da família, e um jovem rato charmoso chamado Stuart é escolhido. Enquanto George fica inicialmente indiferente com o seu novo irmão, o gato da família, Snowbell, se mostra ainda menos entusiasmado com a ideia de ter um rato como seu mestre e planeja se livrar dele.</desc>
+    <category lang="pt">Movie</category>
+    <icon src="http://dtil.tmsimg.com/assets/p24380_v_h8_ah.jpg?w=960&amp;h=540" />
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261213132000 +0000" stop="20261213154000 +0000">
+    <title lang="pt">O Espetacular Homem-Aranha</title>
+    <desc lang="pt">Peter Parker é um adolescente que desenvolve superpoderes ao ser picado por uma aranha radioativa. Ele tenta manter a promessa feita ao pai de Gwen Stacy de que a protegeria de longe, mas está apaixonado. Enquanto isso, os vilões tomam conta da cidade, e o herói enfrenta o poderoso Electro, seu maior desafio, enquanto alguns segredos sobre o passado vêm à tona.</desc>
+    <category lang="pt">Movie</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8548776_v_h8_an.jpg?w=960&amp;h=540" />
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261213154000 +0000" stop="20261213172500 +0000">
+    <title lang="en">Journey to Bethlehem</title>
+    <desc lang="en">Melodias clássicas de Natal e canções pop modernas contam a história de uma jovem com uma responsabilidade inimaginável, um jovem dividido entre o amor e a honra e um rei ciumento.</desc>
+    <category lang="en">Movie</category>
+    <icon src="http://dtil.tmsimg.com/assets/p25571712_v_h8_ac.jpg?w=960&amp;h=540" />
+    <rating>
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261213172500 +0000" stop="20261213190000 +0000">
+    <title lang="pt">12 Vésperas de Natal</title>
+    <desc lang="pt">O Papai Noel dá a um empresário de sucesso 12 chances de reviver o mesmo dia para que ele possa reparar seu relacionamento ruim com seus entes queridos.</desc>
+    <category lang="pt">Movie</category>
+    <icon src="http://dtil.tmsimg.com/assets/p23198157_v_h8_af.jpg?w=960&amp;h=540" />
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261213190000 +0000" stop="20261213202500 +0000">
+    <title lang="pt">MIB - Homens de Preto 2</title>
+    <desc lang="pt">A Terra é ameaçada por Serleena, alienígena cruel disfarçada de modelo. O agente J busca seu ex-parceiro K, que teve a memória apagada e trabalha nos Correios como Kevin Brown. J precisa recuperar as memórias de K para enfrentarem juntos a ameaça.</desc>
+    <category lang="pt">Movie</category>
+    <icon src="http://dtil.tmsimg.com/assets/p29160_v_h10_ah.jpg?w=960&amp;h=540" />
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261213202500 +0000" stop="20261213224500 +0000">
+    <title lang="pt">O Espetacular Homem-Aranha</title>
+    <desc lang="pt">Peter Parker é um adolescente que desenvolve superpoderes ao ser picado por uma aranha radioativa. Ele tenta manter a promessa feita ao pai de Gwen Stacy de que a protegeria de longe, mas está apaixonado. Enquanto isso, os vilões tomam conta da cidade, e o herói enfrenta o poderoso Electro, seu maior desafio, enquanto alguns segredos sobre o passado vêm à tona.</desc>
+    <category lang="pt">Movie</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8548776_v_h8_an.jpg?w=960&amp;h=540" />
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261213224500 +0000" stop="20261214005000 +0000">
+    <title lang="pt">Ghostbusters - Mais Além</title>
+    <desc lang="pt">Uma mãe solo e seus dois filhos se mudam para uma nova cidade e descobrem que têm uma conexão com os Caça-Fantasmas originais e o legado secreto de seu avô.</desc>
+    <category lang="pt">Movie</category>
+    <icon src="http://dtil.tmsimg.com/assets/p16493876_v_h10_ak.jpg?w=960&amp;h=540" />
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261214005000 +0000" stop="20261214031000 +0000">
+    <title lang="pt">Gran Turismo - De Jogador a Corredor</title>
+    <desc lang="pt">O jovem Jann Mardenborough vence uma série de competições do vídeo-game Gran Turismo, promovidas por uma grande empresa automobilística, e ganha a oportunidade de se tornar um piloto profissional.</desc>
+    <category lang="pt">Movie</category>
+    <icon src="http://dtil.tmsimg.com/assets/p23813071_v_h8_an.jpg?w=960&amp;h=540" />
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261214031000 +0000" stop="20261214050000 +0000">
+    <title lang="pt">MIB: Homens de Preto - Internacional</title>
+    <desc lang="pt">Os agentes H e M usam armas de alta tecnologia para combaterem alienígenas que podem assumir a forma de qualquer ser humano.</desc>
+    <category lang="pt">Movie</category>
+    <icon src="http://dtil.tmsimg.com/assets/p16357164_v_h10_ag.jpg?w=960&amp;h=540" />
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="Sony.Movies.Brazil.br" start="20261214050000 +0000" stop="20261214072000 +0000">
+    <title lang="pt">O Espetacular Homem-Aranha</title>
+    <desc lang="pt">Peter Parker é um adolescente que desenvolve superpoderes ao ser picado por uma aranha radioativa. Ele tenta manter a promessa feita ao pai de Gwen Stacy de que a protegeria de longe, mas está apaixonado. Enquanto isso, os vilões tomam conta da cidade, e o herói enfrenta o poderoso Electro, seu maior desafio, enquanto alguns segredos sobre o passado vêm à tona.</desc>
+    <category lang="pt">Movie</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8548776_v_h8_an.jpg?w=960&amp;h=540" />
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
   <programme channel="Band.br (src05)" start="20261210233000 +0000" stop="20261211002500 +0000">
     <title lang="pt">A Traição</title>
     <category lang="pt">Variedades</category>
@@ -1172,11 +2159,83 @@
     <title lang="pt">SFT - MMA</title>
     <category lang="pt">Esporte</category>
   </programme>
+  <programme channel="Band.br (src05)" start="20261213040000 +0000" stop="20261213050000 +0000">
+    <title lang="pt">BWF - Luta Livre</title>
+    <category lang="pt">Esporte</category>
+  </programme>
+  <programme channel="Band.br (src05)" start="20261213050000 +0000" stop="20261213061500 +0000">
+    <title lang="pt">Cine Privé: Entrevistas Sensuais</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Band.br (src05)" start="20261213061500 +0000" stop="20261213070000 +0000">
+    <title lang="pt">Chama no Privé</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Band.br (src05)" start="20261213070000 +0000" stop="20261213083000 +0000">
+    <title lang="pt">Cinema na Madrugada: Armadilha Explosiva</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Band.br (src05)" start="20261213083000 +0000" stop="20261213090000 +0000">
+    <title lang="pt">+info</title>
+    <category lang="pt">Jornalismo</category>
+  </programme>
+  <programme channel="Band.br (src05)" start="20261213090000 +0000" stop="20261213110000 +0000">
+    <title lang="pt">Band Kids - Os Chocolix</title>
+    <category lang="pt">Infantil</category>
+  </programme>
+  <programme channel="Band.br (src05)" start="20261213110000 +0000" stop="20261213130000 +0000">
+    <title lang="pt">Band Kids - O Diário de Mika</title>
+    <category lang="pt">Infantil</category>
+  </programme>
+  <programme channel="Band.br (src05)" start="20261213130000 +0000" stop="20261213133000 +0000">
+    <title lang="pt">Autoband</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Band.br (src05)" start="20261213133000 +0000" stop="20261213140000 +0000">
+    <title lang="pt">A Virada de Chave</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Band.br (src05)" start="20261213140000 +0000" stop="20261213150000 +0000">
+    <title lang="pt">Viva Sorte</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Band.br (src05)" start="20261213150000 +0000" stop="20261213163000 +0000">
+    <title lang="pt">Stock Car: Etapa Interlagos SP - Ao Vivo</title>
+    <category lang="pt">Esporte</category>
+  </programme>
+  <programme channel="Band.br (src05)" start="20261213163000 +0000" stop="20261213185000 +0000">
+    <title lang="pt">Show do Esporte</title>
+    <category lang="pt">Jornalismo</category>
+  </programme>
+  <programme channel="Band.br (src05)" start="20261213185000 +0000" stop="20261213210000 +0000">
+    <title lang="pt">Fla Legends x Seleção do Mundo</title>
+    <category lang="pt">Esporte</category>
+  </programme>
+  <programme channel="Band.br (src05)" start="20261213210000 +0000" stop="20261213230000 +0000">
+    <title lang="pt">Planeta Selvagem</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Band.br (src05)" start="20261213230000 +0000" stop="20261214010000 +0000">
+    <title lang="pt">Perrengue na Band</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Band.br (src05)" start="20261214010000 +0000" stop="20261214020000 +0000">
+    <title lang="pt">Som dos Oceanos</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Band.br (src05)" start="20261214020000 +0000" stop="20261214030000 +0000">
+    <title lang="pt">Canal Livre</title>
+    <category lang="pt">Jornalismo</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261210235000 +0000" stop="20261211013000 +0000">
+    <title lang="pt">Minhas Adoráveis Ex-Namoradas</title>
+    <category lang="pt">Filme</category>
+  </programme>
   <programme channel="Cinemax.br (src05)" start="20261210235100 +0000" stop="20261211013000 +0000">
     <title lang="pt">Minhas Adoráveis Ex-Namoradas</title>
     <category lang="pt">Filme</category>
   </programme>
-  <programme channel="Cinemax.br (src05)" start="20261211013000 +0000" stop="20261211031200 +0000">
+  <programme channel="Cinemax.br (src05)" start="20261211013000 +0000" stop="20261211031300 +0000">
     <title lang="pt">Apagar Histórico</title>
     <category lang="pt">Filme</category>
   </programme>
@@ -1184,23 +2243,51 @@
     <title lang="pt">Free Fire: O Tiroteio</title>
     <category lang="pt">Filme</category>
   </programme>
+  <programme channel="Cinemax.br (src05)" start="20261211031300 +0000" stop="20261211043900 +0000">
+    <title lang="pt">Free Fire: O Tiroteio</title>
+    <category lang="pt">Filme</category>
+  </programme>
   <programme channel="Cinemax.br (src05)" start="20261211043800 +0000" stop="20261211062700 +0000">
     <title lang="pt">Inferno na Montanha</title>
     <category lang="pt">Filme</category>
   </programme>
-  <programme channel="Cinemax.br (src05)" start="20261211062700 +0000" stop="20261211090000 +0000">
+  <programme channel="Cinemax.br (src05)" start="20261211043900 +0000" stop="20261211062700 +0000">
+    <title lang="pt">Inferno na Montanha</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261211062700 +0000" stop="20261211081300 +0000">
     <title lang="pt">Deadwood: O Filme</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261211081300 +0000" stop="20261211085200 +0000">
+    <title lang="pt">Tour do Dopping</title>
     <category lang="pt">Filme</category>
   </programme>
   <programme channel="Cinemax.br (src05)" start="20261211081400 +0000" stop="20261211090000 +0000">
     <title lang="pt">HBO Movies</title>
     <category lang="pt">Variedades</category>
   </programme>
-  <programme channel="Cinemax.br (src05)" start="20261211090000 +0000" stop="20261211103700 +0000">
-    <title lang="pt">Anjos da Noite</title>
+  <programme channel="Cinemax.br (src05)" start="20261211085200 +0000" stop="20261211085500 +0000">
+    <title lang="pt">TNT Buzz</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261211085500 +0000" stop="20261211085600 +0000">
+    <title lang="pt">TNT Buzz</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261211085600 +0000" stop="20261211090000 +0000">
+    <title lang="pt">TNT Buzz</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261211090000 +0000" stop="20261211104900 +0000">
+    <title lang="pt">Confirmação</title>
     <category lang="pt">Filme</category>
   </programme>
   <programme channel="Cinemax.br (src05)" start="20261211103700 +0000" stop="20261211122400 +0000">
+    <title lang="pt">Fora do Rumo</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261211104900 +0000" stop="20261211123300 +0000">
     <title lang="pt">Fora do Rumo</title>
     <category lang="pt">Filme</category>
   </programme>
@@ -1208,7 +2295,15 @@
     <title lang="pt">Efeito Dominó</title>
     <category lang="pt">Filme</category>
   </programme>
+  <programme channel="Cinemax.br (src05)" start="20261211123300 +0000" stop="20261211142200 +0000">
+    <title lang="pt">Efeito Dominó</title>
+    <category lang="pt">Filme</category>
+  </programme>
   <programme channel="Cinemax.br (src05)" start="20261211141600 +0000" stop="20261211155700 +0000">
+    <title lang="pt">MIB: Homens De Preto 3</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261211142200 +0000" stop="20261211160300 +0000">
     <title lang="pt">MIB: Homens De Preto 3</title>
     <category lang="pt">Filme</category>
   </programme>
@@ -1216,23 +2311,43 @@
     <title lang="pt">Jumanji</title>
     <category lang="pt">Filme</category>
   </programme>
+  <programme channel="Cinemax.br (src05)" start="20261211160300 +0000" stop="20261211174200 +0000">
+    <title lang="pt">Jumanji</title>
+    <category lang="pt">Filme</category>
+  </programme>
   <programme channel="Cinemax.br (src05)" start="20261211173900 +0000" stop="20261211191800 +0000">
     <title lang="pt">Annabelle</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261211174200 +0000" stop="20261211191600 +0000">
+    <title lang="pt">Annabelle</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261211191600 +0000" stop="20261211220400 +0000">
+    <title lang="pt">Django Livre</title>
     <category lang="pt">Filme</category>
   </programme>
   <programme channel="Cinemax.br (src05)" start="20261211191800 +0000" stop="20261211220500 +0000">
     <title lang="pt">Django Livre</title>
     <category lang="pt">Filme</category>
   </programme>
+  <programme channel="Cinemax.br (src05)" start="20261211220400 +0000" stop="20261211234700 +0000">
+    <title lang="pt">MIB: Homens De Preto 3</title>
+    <category lang="pt">Filme</category>
+  </programme>
   <programme channel="Cinemax.br (src05)" start="20261211220500 +0000" stop="20261211234800 +0000">
     <title lang="pt">MIB: Homens De Preto 3</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261211234700 +0000" stop="20261212013000 +0000">
+    <title lang="pt">Jumanji</title>
     <category lang="pt">Filme</category>
   </programme>
   <programme channel="Cinemax.br (src05)" start="20261211234800 +0000" stop="20261212013000 +0000">
     <title lang="pt">Jumanji</title>
     <category lang="pt">Filme</category>
   </programme>
-  <programme channel="Cinemax.br (src05)" start="20261212013000 +0000" stop="20261212030800 +0000">
+  <programme channel="Cinemax.br (src05)" start="20261212013000 +0000" stop="20261212030900 +0000">
     <title lang="pt">Annabelle</title>
     <category lang="pt">Filme</category>
   </programme>
@@ -1240,9 +2355,25 @@
     <title lang="pt">Django Livre</title>
     <category lang="pt">Filme</category>
   </programme>
+  <programme channel="Cinemax.br (src05)" start="20261212030900 +0000" stop="20261212055600 +0000">
+    <title lang="pt">Django Livre</title>
+    <category lang="pt">Filme</category>
+  </programme>
   <programme channel="Cinemax.br (src05)" start="20261212055300 +0000" stop="20261212093900 +0000">
     <title lang="pt">Anjos da Noite</title>
     <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261212055600 +0000" stop="20261212080200 +0000">
+    <title lang="pt">Anjos da Noite</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261212080200 +0000" stop="20261212084400 +0000">
+    <title lang="pt">7 Dias no Inferno</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261212084400 +0000" stop="20261212093900 +0000">
+    <title lang="pt">Hollywood One On One 2026</title>
+    <category lang="pt">Variedades</category>
   </programme>
   <programme channel="Cinemax.br (src05)" start="20261212093900 +0000" stop="20261212100700 +0000">
     <title lang="pt">A Novíssima Roupa do Imperador</title>
@@ -1282,6 +2413,58 @@
   </programme>
   <programme channel="Cinemax.br (src05)" start="20261213013000 +0000" stop="20261213034400 +0000">
     <title lang="pt">Matrix</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261213034400 +0000" stop="20261213053100 +0000">
+    <title lang="pt">Operação Secreta</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261213053100 +0000" stop="20261213071600 +0000">
+    <title lang="pt">Fora do Rumo</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261213071600 +0000" stop="20261213090000 +0000">
+    <title lang="pt">À Mão Armada</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261213090000 +0000" stop="20261213105200 +0000">
+    <title lang="pt">Os Mercenários 2</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261213105200 +0000" stop="20261213124400 +0000">
+    <title lang="pt">Natal em Harmonia</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261213124400 +0000" stop="20261213142600 +0000">
+    <title lang="pt">10.000 A.C.</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261213142600 +0000" stop="20261213162900 +0000">
+    <title lang="pt">O Besouro Verde</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261213162900 +0000" stop="20261213182000 +0000">
+    <title lang="pt">Jack, O Caçador De Gigantes</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261213182000 +0000" stop="20261213195400 +0000">
+    <title lang="pt">Fúria de Titãs 2</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261213195400 +0000" stop="20261213213500 +0000">
+    <title lang="pt">10.000 A.C.</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261213213500 +0000" stop="20261213233900 +0000">
+    <title lang="pt">O Besouro Verde</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261213233900 +0000" stop="20261214013000 +0000">
+    <title lang="pt">Jack, O Caçador De Gigantes</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Cinemax.br (src05)" start="20261214013000 +0000" stop="20261214030400 +0000">
+    <title lang="pt">Fúria de Titãs 2</title>
     <category lang="pt">Filme</category>
   </programme>
   <programme channel="Multishow.br (src05)" start="20261210213100 +0000" stop="20261211013100 +0000">
@@ -1624,9 +2807,153 @@
     <title lang="pt">Prêmio Multishow - Musicais</title>
     <category lang="pt">Variedades</category>
   </programme>
-  <programme channel="Multishow.br (src05)" start="20261213022800 +0000" stop="20261213032500 +0000">
+  <programme channel="Multishow.br (src05)" start="20261213022800 +0000" stop="20261213025800 +0000">
+    <title lang="pt">Especial Prêmio Multishow</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213025800 +0000" stop="20261213034700 +0000">
     <title lang="pt">Vai Que Cola</title>
     <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213034700 +0000" stop="20261213044900 +0000">
+    <title lang="pt">O Verão Que Mudou A Minha Vida</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213044900 +0000" stop="20261213054900 +0000">
+    <title lang="pt">O Verão Que Mudou A Minha Vida</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213054900 +0000" stop="20261213064700 +0000">
+    <title lang="pt">O Verão Que Mudou A Minha Vida</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213064700 +0000" stop="20261213075000 +0000">
+    <title lang="pt">O Verão Que Mudou A Minha Vida</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213075000 +0000" stop="20261213090000 +0000">
+    <title lang="pt">O Verão Que Mudou A Minha Vida</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213090000 +0000" stop="20261213100000 +0000">
+    <title lang="pt">O Verão Que Mudou A Minha Vida</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213100000 +0000" stop="20261213103000 +0000">
+    <title lang="pt">Prêmio Multishow - Musicais</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213103000 +0000" stop="20261213105500 +0000">
+    <title lang="pt">Chaves</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213105500 +0000" stop="20261213112100 +0000">
+    <title lang="pt">Chapolin</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213112100 +0000" stop="20261213113000 +0000">
+    <title lang="pt">Humor Multishow</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213113000 +0000" stop="20261213113300 +0000">
+    <title lang="pt">Tvz Gospel</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213113300 +0000" stop="20261213113600 +0000">
+    <title lang="pt">Tvz Gospel</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213113600 +0000" stop="20261213113900 +0000">
+    <title lang="pt">Tvz Gospel</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213113900 +0000" stop="20261213114200 +0000">
+    <title lang="pt">Tvz Gospel</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213114200 +0000" stop="20261213115700 +0000">
+    <title lang="pt">Tvz Gospel</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213115700 +0000" stop="20261213120000 +0000">
+    <title lang="pt">Tvz Gospel</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213120000 +0000" stop="20261213125900 +0000">
+    <title lang="pt">O Verão Que Mudou A Minha Vida</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213125900 +0000" stop="20261213140200 +0000">
+    <title lang="pt">O Verão Que Mudou A Minha Vida</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213140200 +0000" stop="20261213150700 +0000">
+    <title lang="pt">O Verão Que Mudou A Minha Vida</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213150700 +0000" stop="20261213162000 +0000">
+    <title lang="pt">O Verão Que Mudou A Minha Vida</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213162000 +0000" stop="20261213174200 +0000">
+    <title lang="pt">O Verão Que Mudou A Minha Vida</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213174200 +0000" stop="20261213181200 +0000">
+    <title lang="pt">Prêmio Multishow - Musicais</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213181200 +0000" stop="20261213184200 +0000">
+    <title lang="pt">Especial Prêmio Multishow</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213184200 +0000" stop="20261213192600 +0000">
+    <title lang="pt">Vai Que Cola</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213192600 +0000" stop="20261213201900 +0000">
+    <title lang="pt">Vai Que Cola</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213201900 +0000" stop="20261213211000 +0000">
+    <title lang="pt">Vai Que Cola</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213211000 +0000" stop="20261213214400 +0000">
+    <title lang="pt">Sessão Nostalgia - Tapas E Beijos</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213214400 +0000" stop="20261213221600 +0000">
+    <title lang="pt">Sessão Nostalgia - Tapas E Beijos</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213221600 +0000" stop="20261213225700 +0000">
+    <title lang="pt">Sessão Nostalgia - Tapas E Beijos</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213225700 +0000" stop="20261213233000 +0000">
+    <title lang="pt">Sessão Nostalgia - A Grande Família</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261213233000 +0000" stop="20261214000600 +0000">
+    <title lang="pt">Sessão Nostalgia - A Grande Família</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261214000600 +0000" stop="20261214004700 +0000">
+    <title lang="pt">Sessão Nostalgia - A Grande Família</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261214004700 +0000" stop="20261214013000 +0000">
+    <title lang="pt">Sessão Nostalgia - A Grande Família</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261214013000 +0000" stop="20261214021500 +0000">
+    <title lang="pt">Prêmio Multishow 2026</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="Multishow.br (src05)" start="20261214021500 +0000" stop="20261214040000 +0000">
+    <title lang="pt">Prêmio Multishow 2026</title>
+    <category lang="pt">Variedades</category>
   </programme>
   <programme channel="SBT.br" start="20261210234500 +0000" stop="20261211010000 +0000">
     <title lang="pt">Amor Valente</title>
@@ -1762,6 +3089,58 @@
   </programme>
   <programme channel="SBT.br" start="20261213013000 +0000" stop="20261213031500 +0000">
     <title lang="pt">Viva a Noite</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="SBT.br" start="20261213031500 +0000" stop="20261213041500 +0000">
+    <title lang="pt">Programa do João</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="SBT.br" start="20261213041500 +0000" stop="20261213053000 +0000">
+    <title lang="pt">Sabadão de Todos</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="SBT.br" start="20261213053000 +0000" stop="20261213090000 +0000">
+    <title lang="pt">SBT Notícias</title>
+    <category lang="pt">Jornalismo</category>
+  </programme>
+  <programme channel="SBT.br" start="20261213090000 +0000" stop="20261213100000 +0000">
+    <title lang="pt">SBT Notícias</title>
+    <category lang="pt">Jornalismo</category>
+  </programme>
+  <programme channel="SBT.br" start="20261213100000 +0000" stop="20261213103000 +0000">
+    <title lang="pt">Pé na Estrada</title>
+    <category lang="pt">Jornalismo</category>
+  </programme>
+  <programme channel="SBT.br" start="20261213103000 +0000" stop="20261213113000 +0000">
+    <title lang="pt">SBT Sports</title>
+    <category lang="pt">Jornalismo</category>
+  </programme>
+  <programme channel="SBT.br" start="20261213113000 +0000" stop="20261213120000 +0000">
+    <title lang="pt">Webmotors</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="SBT.br" start="20261213120000 +0000" stop="20261213123000 +0000">
+    <title lang="pt">Box Aberto</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="SBT.br" start="20261213123000 +0000" stop="20261213140000 +0000">
+    <title lang="pt">Notícias Impressionantes</title>
+    <category lang="pt">Jornalismo</category>
+  </programme>
+  <programme channel="SBT.br" start="20261213140000 +0000" stop="20261213141500 +0000">
+    <title lang="pt">Sorteio da Tele Sena</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="SBT.br" start="20261213141500 +0000" stop="20261213210000 +0000">
+    <title lang="pt">Domingo Legal</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="SBT.br" start="20261213210000 +0000" stop="20261213220000 +0000">
+    <title lang="pt">The Voice Brasil - Semifinal - Ao Vivo</title>
+    <category lang="pt">Variedades</category>
+  </programme>
+  <programme channel="SBT.br" start="20261213220000 +0000" stop="20261214030000 +0000">
+    <title lang="pt">Programa Silvio Santos com Patrícia Abravanel</title>
     <category lang="pt">Variedades</category>
   </programme>
   <programme channel="Universal.Channel.br (src05)" start="20261210234000 +0000" stop="20261211003000 +0000">
@@ -2004,6 +3383,110 @@
     <title lang="pt">Chicago P.D.</title>
     <category lang="pt">Séries</category>
   </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213030000 +0000" stop="20261213035000 +0000">
+    <title lang="pt">Chicago P.D.</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213035000 +0000" stop="20261213044000 +0000">
+    <title lang="pt">Chicago P.D.</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213044000 +0000" stop="20261213053000 +0000">
+    <title lang="pt">Chicago P.D.</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213053000 +0000" stop="20261213062000 +0000">
+    <title lang="pt">Chicago P.D.</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213062000 +0000" stop="20261213071000 +0000">
+    <title lang="pt">Chicago Med</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213071000 +0000" stop="20261213080500 +0000">
+    <title lang="pt">Chicago Fire</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213080500 +0000" stop="20261213090000 +0000">
+    <title lang="pt">Chicago P.D.</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213090000 +0000" stop="20261213100000 +0000">
+    <title lang="pt">Law &amp; Order: Svu</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213100000 +0000" stop="20261213110000 +0000">
+    <title lang="pt">Law &amp; Order: Svu</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213110000 +0000" stop="20261213115500 +0000">
+    <title lang="pt">Law &amp; Order: Svu</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213115500 +0000" stop="20261213125000 +0000">
+    <title lang="pt">Law &amp; Order: Svu</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213125000 +0000" stop="20261213134000 +0000">
+    <title lang="pt">Law &amp; Order: Svu</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213134000 +0000" stop="20261213143000 +0000">
+    <title lang="pt">Law &amp; Order: Svu</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213143000 +0000" stop="20261213152000 +0000">
+    <title lang="pt">Law &amp; Order: Svu</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213152000 +0000" stop="20261213161000 +0000">
+    <title lang="pt">Law &amp; Order: Svu</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213161000 +0000" stop="20261213170000 +0000">
+    <title lang="pt">Law &amp; Order: Svu</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213170000 +0000" stop="20261213175000 +0000">
+    <title lang="pt">Law &amp; Order: Svu</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213175000 +0000" stop="20261213184000 +0000">
+    <title lang="pt">Law &amp; Order: Svu</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213184000 +0000" stop="20261213193000 +0000">
+    <title lang="pt">Law &amp; Order: Svu</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213193000 +0000" stop="20261213202000 +0000">
+    <title lang="pt">Law &amp; Order: Svu</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213202000 +0000" stop="20261213211000 +0000">
+    <title lang="pt">Law &amp; Order: Svu</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213211000 +0000" stop="20261213220000 +0000">
+    <title lang="pt">Law &amp; Order: Svu</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213220000 +0000" stop="20261213234500 +0000">
+    <title lang="pt">Licença Para Enlouquecer</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261213234500 +0000" stop="20261214013000 +0000">
+    <title lang="pt">Reação Em Cadeia</title>
+    <category lang="pt">Filme</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261214013000 +0000" stop="20261214020000 +0000">
+    <title lang="pt">Unidade Básica</title>
+    <category lang="pt">Séries</category>
+  </programme>
+  <programme channel="Universal.Channel.br (src05)" start="20261214020000 +0000" stop="20261214030000 +0000">
+    <title lang="pt">Sede De Justiça</title>
+    <category lang="pt">Séries</category>
+  </programme>
   <programme channel="HBOPOP.br" start="20261211000000 +0000" stop="20261211020000 +0000">
     <title>Esposa de Mentirinha</title>
     <desc>Infeliz em sua tentativa de casamento, Danny passa a vivenciar relacionamentos sem compromisso para driblar a carência. Assim, ele toca sua vida como cirurgião plástico bem-sucedido, tendo sua melhor amiga Katherine, mãe solteira de um casal, como fiel escudeira. Quando conhece a jovem Palmer e a paixão toma conta de ambos, ele inventa, para tentar conquistá-la, que é marido de Katherine, pai das crianças e que vai se separar.</desc>
@@ -2047,6 +3530,58 @@
   <programme channel="HBOPOP.br" start="20261211155000 +0000" stop="20261211174500 +0000">
     <title>Caçador de Recompensas</title>
     <desc>Milo Boyd é um ex-policial que se tornou caçador de recompensas. Sua missão é prender a repórter Nicole, que também é sua ex-esposa. Ele acaba descobrindo que tem mais gente atrás dela devido a uma reportagem sobre um possível assassinato. Os dois ficam na mira dos criminosos e decidem se juntar para escapar do perigo.</desc>
+  </programme>
+  <programme channel="HBOPOP.br" start="20261211174500 +0000" stop="20261211193000 +0000">
+    <title>O Turista</title>
+    <desc>Em viagem à Europa após uma decepção amorosa, o professor Frank Tupelo encontra a misteriosa Elise. O que começa como um flerte casual logo o arrasta para uma aventura perigosa de conspiração internacional entre espiões e criminosos.</desc>
+  </programme>
+  <programme channel="HBOPOP.br" start="20261211193000 +0000" stop="20261211211500 +0000">
+    <title>Se Beber, Não Case! Parte 2</title>
+    <desc>Dois anos depois da desastrosa despedida de solteiro de Doug em Las Vegas, agora é a vez de Stu. Ele decide se casar na Tailândia, país de sua futura mulher. Com medo de que os incidentes da despedida de solteiro em Las Vegas se repitam, Stu organiza muito bem a comemoração, mas nada sai como o esperado, e as confusões prometem ser inimagináveis.</desc>
+  </programme>
+  <programme channel="HBOPOP.br" start="20261211211500 +0000" stop="20261211230500 +0000">
+    <title>Orgulho e Preconceito e Zumbis</title>
+    <desc>Na Inglaterra vitoriana, uma misteriosa praga de zumbis transforma o país em campo de batalha. Elizabeth Bennet, exímia lutadora, supera suas diferenças com o arrogante Sr. Darcy para formarem uma improvável aliança e salvarem todos dos mortos-vivos.</desc>
+  </programme>
+  <programme channel="HBOPOP.br" start="20261211230500 +0000" stop="20261212010000 +0000">
+    <title>Superbad - É Hoje</title>
+    <desc>Os adolescentes Seth e Evan têm grandes esperanças para uma festa de formatura. Eles pretendem beber e conquistar as garotas para que eles possam se tornar parte da turma mais popular da escola, mas enfrentam vários percalços.</desc>
+  </programme>
+  <programme channel="HBOPOP.br" start="20261212010000 +0000" stop="20261212024500 +0000">
+    <title>Se Beber, Não Case! Parte 2</title>
+    <desc>Dois anos depois da desastrosa despedida de solteiro de Doug em Las Vegas, agora é a vez de Stu. Ele decide se casar na Tailândia, país de sua futura mulher. Com medo de que os incidentes da despedida de solteiro em Las Vegas se repitam, Stu organiza muito bem a comemoração, mas nada sai como o esperado, e as confusões prometem ser inimagináveis.</desc>
+  </programme>
+  <programme channel="HBOPOP.br" start="20261212024500 +0000" stop="20261212031500 +0000">
+    <title>Só Acontece na Flórida</title>
+    <desc>S3 E2 — Temporada 3 Episódio 2Em Pompano Beach, na Flórida, um ex-preso político que se tornou atleta de resistência decide atravessar o oceano correndo dentro de uma bola de hamster feita em casa.</desc>
+  </programme>
+  <programme channel="HBOPOP.br" start="20261212031500 +0000" stop="20261212045500 +0000">
+    <title>After - Para Sempre</title>
+    <desc>Hardin precisa terminar seu livro, mas sofre com um bloqueio criativo total. Ainda ligado ao passado, ele descobre que Tessa está em Portugal e parte para encontrá-la. Mas ele logo percebe que deve mudar de atitude se quiser recuperá-la.</desc>
+  </programme>
+  <programme channel="HBOPOP.br" start="20261212045500 +0000" stop="20261212071500 +0000">
+    <title>Razão e Sensibilidade</title>
+    <desc>Quando o pai de Elinor Dashwood morre, as finanças de sua família vão mal das pernas. Após a mudança dos Dashwood para um chalé em Devonshire, a irmã de Elinor, Marianne, fica dividida entre o belo John Willoughby e um coronel mais velho, Brandon. Enquanto isso, as esperanças românticas de Elinor com Edward Ferrars são prejudicadas devido ao seu compromisso.</desc>
+  </programme>
+  <programme channel="HBOPOP.br" start="20261212071500 +0000" stop="20261212090000 +0000">
+    <title>Ricki and The Flash - De Volta para Casa</title>
+    <desc>Ricki Rendazzo largou a família para se tornar uma grande estrela do rock na Califórnia. Agora, a cantora volta para casa, em Indiana, e tenta se reaproximar dos seus três filhos e ex-marido, na tentativa de corrigir os erros do passado.</desc>
+  </programme>
+  <programme channel="HBOPOP.br" start="20261212090000 +0000" stop="20261212100500 +0000">
+    <title>Sarah Squirm - Em Carne Viva</title>
+    <desc>SpecialO alter ego profano de Sarah Sherman, Sarah Squirm, libera uma hora de nojeiras repleta de fluidos corporais, confissões que expõem feridas abertas e piadas que deixam cicatrizes na alma.</desc>
+  </programme>
+  <programme channel="HBOPOP.br" start="20261212100500 +0000" stop="20261212114500 +0000">
+    <title>A Inveja Mata</title>
+    <desc>Tim tem a oportunidade de investir no Vaporizador, a última invenção de seu amigo Nick, que afirma que o produto faz qualquer substância desaparecer. Tim não aceita investir no Vaporizador porque acha que não vai ganhar muito, porém a invenção torna-se lucrativa. Enquanto a vida de Tim desmorona, a de Nick melhora, causando uma tensão entre os dois, até que o misterioso J-Man se envolve.</desc>
+  </programme>
+  <programme channel="HBOPOP.br" start="20261212114500 +0000" stop="20261212133000 +0000">
+    <title>Minhas Adoráveis Ex-Namoradas</title>
+    <desc>Connor é um fotógrafo de celebridades que desfruta da vida de solteiro com várias mulheres. Às vésperas do casamento do seu irmão, Connor recebe a visita dos espíritos de suas amantes rejeitadas, que o levam para uma odisseia através de seus relacionamentos fracassados para descobrir o motivo de Connor ser um mulherengo. Se houver alguma esperança, ele ainda pode encontrar um verdadeiro amor.</desc>
+  </programme>
+  <programme channel="HBOPOP.br" start="20261212133000 +0000" stop="20261212150500 +0000">
+    <title>Professora sem Classe</title>
+    <desc>Para a maioria, o ensino é uma profissão honrosa, exceto para Elizabeth. A desbocada e embriagada professora mal pode esperar para se casar com um homem rico e largar o emprego, mas assim que seu namorado a deixa, ela precisa repensar sobre seus planos. Quando Scott Delacorte, um professor substituto bonito e rico chega à escola, Elizabeth encontra nele uma saída para sua situação, mas terá de enfrentar a forte concorrência de Amy, uma colega popular e alegre.</desc>
   </programme>
   <programme channel="REDETV.br" start="20261210233000 +0000" stop="20261211003000 +0000">
     <title>Igreja Internacional da Graça de Deus</title>
@@ -2101,6 +3636,90 @@
     <desc>Sports talkA atração mostra os principais assuntos esportivos, campeonatos internacionais e torneios nacionais, com os melhores momentos.</desc>
   </programme>
   <programme channel="REDETV.br" start="20261211160000 +0000" stop="20261211180000 +0000">
+    <title>Igreja Universal do Reino de Deus</title>
+    <desc>ReligiousAcompanhe momentos de fé proporcionados pela Igreja Universal do Reino de Deus.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261211180000 +0000" stop="20261211200000 +0000">
+    <title>A Tarde É Sua</title>
+    <desc>EntertainmentAs novidades do mundo das celebridades com comentários e trocas de ideias sobre as últimas notícias de comportamento, artes, política, saúde, economia e educação e reflexões dinâmicas sobre os assuntos do momento.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261211200000 +0000" stop="20261211210000 +0000">
+    <title>Igreja Universal do Reino de Deus</title>
+    <desc>ReligiousAcompanhe momentos de fé proporcionados pela Igreja Universal do Reino de Deus.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261211210000 +0000" stop="20261211223000 +0000">
+    <title>RedeTV! Notícias - 2ª Edição</title>
+    <desc>NewsTelejornal traz as principais notícias do Brasil e do mundo em tempo real.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261211223000 +0000" stop="20261211233000 +0000">
+    <title>RedeTV! News</title>
+    <desc>NewsOs principais acontecimentos do Brasil e do mundo, com correspondentes internacionais e os melhores comentaristas da imprensa brasileira.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261211233000 +0000" stop="20261212003000 +0000">
+    <title>Igreja Internacional da Graça de Deus</title>
+    <desc>ReligiousAcompanhe a programação da Igreja Universal da Graça de Deus.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261212003000 +0000" stop="20261212004000 +0000">
+    <title>Rapidinhas da Fama</title>
+    <desc>VarietyAs últimas novidades do mundo dos famosos de maneira rápida e dinâmica.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261212004000 +0000" stop="20261212014500 +0000">
+    <title>TV Fama</title>
+    <desc>VarietyTudo o que acontece no mundo das celebridades. As festas mais badaladas, os bastidores dos eventos exclusivos e as casas dos mais ricos e famosos.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261212014500 +0000" stop="20261212024500 +0000">
+    <title>Operação Resgate</title>
+    <desc>RealityA rotina do Corpo de Bombeiros e do Samu (Serviço de Atendimento Móvel de Urgência) em São Paulo.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261212024500 +0000" stop="20261212031500 +0000">
+    <title>Leitura Dinâmica</title>
+    <desc>NewsmagazineRevista eletrônica que apresenta o que foi destaque no dia e o que será manchete amanhã. Os universos da moda, cultura e estilo também são contemplados.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261212031500 +0000" stop="20261212060000 +0000">
+    <title>Madrugada Animada</title>
+    <desc>ComedyJoão Kleber comanda uma atração cheia de humor, pegadinhas e esquetes divertidas.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261212060000 +0000" stop="20261212080000 +0000">
+    <title>Igreja da Graça no Seu Lar</title>
+    <desc>ReligiousCultos realizados com ensinamentos bíblicos, louvor e adoração.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261212080000 +0000" stop="20261212090000 +0000">
+    <title>A Hora do Zap</title>
+    <desc>EntertainmentExibição dos vídeos mais divertidos e engraçados da internet.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261212090000 +0000" stop="20261212100000 +0000">
+    <title>Igreja Universal do Reino de Deus</title>
+    <desc>ReligiousAcompanhe momentos de fé proporcionados pela Igreja Universal do Reino de Deus.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261212100000 +0000" stop="20261212103000 +0000">
+    <title>Ultrafarma</title>
+    <desc>ConsumerConfira a venda de remédios pela televisão promovida pela Ultrafarma.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261212103000 +0000" stop="20261212113000 +0000">
+    <title>Santuário de São Judas Tadeu</title>
+    <desc>ReligiousAs missas e eventos do Santuário de São Judas Tadeu.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261212113000 +0000" stop="20261212120000 +0000">
+    <title>Ultrafarma</title>
+    <desc>ConsumerConfira a venda de remédios pela televisão promovida pela Ultrafarma.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261212120000 +0000" stop="20261212123000 +0000">
+    <title>Vitória em Cristo</title>
+    <desc>ReligiousAcompanhe a palavra de Deus com o pastor Silas Malafaia.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261212123000 +0000" stop="20261212130000 +0000">
+    <title>Ultrafarma</title>
+    <desc>ConsumerConfira a venda de remédios pela televisão promovida pela Ultrafarma.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261212130000 +0000" stop="20261212133000 +0000">
+    <title>A Voz de Deus</title>
+    <desc>ReligiousO culto de celebração e adoração a Deus.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261212133000 +0000" stop="20261212140000 +0000">
+    <title>Ultrafarma</title>
+    <desc>ConsumerConfira a venda de remédios pela televisão promovida pela Ultrafarma.</desc>
+  </programme>
+  <programme channel="REDETV.br" start="20261212140000 +0000" stop="20261212150000 +0000">
     <title>Igreja Universal do Reino de Deus</title>
     <desc>ReligiousAcompanhe momentos de fé proporcionados pela Igreja Universal do Reino de Deus.</desc>
   </programme>
@@ -3287,6 +4906,422 @@
     <category lang="pt-BR">Crime drama</category>
     <rating>
       <value>16</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261210230000 +0000" stop="20261211010000 +0000">
+    <title lang="pt-BR">Motoqueiro Fantasma</title>
+    <desc lang="pt-BR">Um jovem chamado Johnny Blaze aceita vender sua alma para salvar a vida do pai. Anos depois, trabalhando como um famoso dublê e motociclista, ele reencontra seu grande amor, Roxanne, que agora é repórter, e o homem com quem fez o pacto, Mefisto. Ele oferece a Johnny a chance de recuperar sua alma caso o destemido piloto aceite se transformar em um agente sobrenatural movido por vingança e justiça: o Motoqueiro Fantasma.</desc>
+    <category lang="pt-BR">Action</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261211010000 +0000" stop="20261211033500 +0000">
+    <title lang="pt-BR">Hulk</title>
+    <desc lang="pt-BR">Bruce Banner é um cientista e trabalha ao lado de sua grande paixão, a bela Betty Ross, em um projeto que envolve a reconstituição de tecidos com a utilização da radiação gama. O problema todo começa quando, após ter seus genes alterados por um acidente envolvendo a radiação gama, Bruce Banner passa a se transformar em um ser gigantesco e verde que expressa no corpo todos os seus demônios mais íntimos e pessoais.</desc>
+    <category lang="pt-BR">Fantasy</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261211033500 +0000" stop="20261211065500 +0000">
+    <title lang="pt-BR">King Kong</title>
+    <desc lang="pt-BR">Na década de 1930, o cineasta Carl Denham e sua equipe fazem uma viagem de Nova York até uma ilha misteriosa para as filmagens de um novo longa-metragem. O dramaturgo Jack Driscoll e a atriz Ann Darrow fazem parte da expedição. Depois que a tripulação chega ao local, Ann é raptada e oferecida como sacrifício a um gorila gigantesco. Enquanto procuram por ela, o grupo se depara com dinossauros e outras criaturas pré-históricas incríveis, assustadoras e perigosas.</desc>
+    <category lang="pt-BR">Adventure</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261211065500 +0000" stop="20261211085500 +0000">
+    <title lang="pt-BR">O Livro de Eli</title>
+    <desc lang="pt-BR">Trinta anos depois da guerra ter dizimado o mundo, um guerreiro solitário chamado Eli caminha por horizontes arruinados dando esperança aos que restaram. Apenas outro homem compreende o poder de um livro que Eli carrega e está determinado a se apoderar dele. Apesar de Eli preferir a paz, ele arriscará a sua vida para proteger a sua carga preciosa, pois precisa cumprir o seu destino de ajudar a restaurar a humanidade.</desc>
+    <category lang="pt-BR">Adventure</category>
+    <rating>
+      <value>R</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261211085500 +0000" stop="20261211093000 +0000">
+    <title lang="pt-BR">Planet Action</title>
+    <desc lang="pt-BR">De tiroteios com caubóis a carros explodindo e monstros rugindo, acompanhe os bastidores dos melhores filmes de ação lançados.</desc>
+    <category lang="pt-BR">Entertainment</category>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261211093000 +0000" stop="20261211100000 +0000">
+    <title lang="pt-BR">Planet Action</title>
+    <desc lang="pt-BR">De tiroteios com caubóis a carros explodindo e monstros rugindo, acompanhe os bastidores dos melhores filmes de ação lançados.</desc>
+    <category lang="pt-BR">Entertainment</category>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261211100000 +0000" stop="20261211103000 +0000">
+    <title lang="pt-BR">Planet Action</title>
+    <desc lang="pt-BR">De tiroteios com caubóis a carros explodindo e monstros rugindo, acompanhe os bastidores dos melhores filmes de ação lançados.</desc>
+    <category lang="pt-BR">Entertainment</category>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261211103000 +0000" stop="20261211110000 +0000">
+    <title lang="pt-BR">Planet Action</title>
+    <desc lang="pt-BR">De tiroteios com caubóis a carros explodindo e monstros rugindo, acompanhe os bastidores dos melhores filmes de ação lançados.</desc>
+    <category lang="pt-BR">Entertainment</category>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261211110000 +0000" stop="20261211113000 +0000">
+    <title lang="pt-BR">Planet Action</title>
+    <desc lang="pt-BR">De tiroteios com caubóis a carros explodindo e monstros rugindo, acompanhe os bastidores dos melhores filmes de ação lançados.</desc>
+    <category lang="pt-BR">Entertainment</category>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261211113000 +0000" stop="20261211120000 +0000">
+    <title lang="pt-BR">Planet Action</title>
+    <desc lang="pt-BR">De tiroteios com caubóis a carros explodindo e monstros rugindo, acompanhe os bastidores dos melhores filmes de ação lançados.</desc>
+    <category lang="pt-BR">Entertainment</category>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261211120000 +0000" stop="20261211123500 +0000">
+    <title lang="pt-BR">Planet Action</title>
+    <desc lang="pt-BR">De tiroteios com caubóis a carros explodindo e monstros rugindo, acompanhe os bastidores dos melhores filmes de ação lançados.</desc>
+    <category lang="pt-BR">Entertainment</category>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261211123500 +0000" stop="20261211131000 +0000">
+    <title lang="pt-BR">Planet Action</title>
+    <desc lang="pt-BR">De tiroteios com caubóis a carros explodindo e monstros rugindo, acompanhe os bastidores dos melhores filmes de ação lançados.</desc>
+    <category lang="pt-BR">Entertainment</category>
+    <rating>
+      <value>A12</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261211131000 +0000" stop="20261211143000 +0000">
+    <title lang="pt-BR">Mil Luas</title>
+    <desc lang="pt-BR">Chiara, uma imigrante italiana de 80 anos, precisa lidar com a dor da perda ao ver seu restaurante ser vendido. Ela, então, começa uma jornada para descobrir mais sobre si mesma por meio de encontros com novas pessoas.</desc>
+    <category lang="pt-BR">Drama</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261211143000 +0000" stop="20261211175000 +0000">
+    <title lang="pt-BR">King Kong</title>
+    <desc lang="pt-BR">Na década de 1930, o cineasta Carl Denham e sua equipe fazem uma viagem de Nova York até uma ilha misteriosa para as filmagens de um novo longa-metragem. O dramaturgo Jack Driscoll e a atriz Ann Darrow fazem parte da expedição. Depois que a tripulação chega ao local, Ann é raptada e oferecida como sacrifício a um gorila gigantesco. Enquanto procuram por ela, o grupo se depara com dinossauros e outras criaturas pré-históricas incríveis, assustadoras e perigosas.</desc>
+    <category lang="pt-BR">Adventure</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261211175000 +0000" stop="20261211202500 +0000">
+    <title lang="pt-BR">Hulk</title>
+    <desc lang="pt-BR">Bruce Banner é um cientista e trabalha ao lado de sua grande paixão, a bela Betty Ross, em um projeto que envolve a reconstituição de tecidos com a utilização da radiação gama. O problema todo começa quando, após ter seus genes alterados por um acidente envolvendo a radiação gama, Bruce Banner passa a se transformar em um ser gigantesco e verde que expressa no corpo todos os seus demônios mais íntimos e pessoais.</desc>
+    <category lang="pt-BR">Fantasy</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261211202500 +0000" stop="20261211222500 +0000">
+    <title lang="pt-BR">Motoqueiro Fantasma</title>
+    <desc lang="pt-BR">Um jovem chamado Johnny Blaze aceita vender sua alma para salvar a vida do pai. Anos depois, trabalhando como um famoso dublê e motociclista, ele reencontra seu grande amor, Roxanne, que agora é repórter, e o homem com quem fez o pacto, Mefisto. Ele oferece a Johnny a chance de recuperar sua alma caso o destemido piloto aceite se transformar em um agente sobrenatural movido por vingança e justiça: o Motoqueiro Fantasma.</desc>
+    <category lang="pt-BR">Action</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261211222500 +0000" stop="20261212010000 +0000">
+    <title lang="pt-BR">Hulk</title>
+    <desc lang="pt-BR">Bruce Banner é um cientista e trabalha ao lado de sua grande paixão, a bela Betty Ross, em um projeto que envolve a reconstituição de tecidos com a utilização da radiação gama. O problema todo começa quando, após ter seus genes alterados por um acidente envolvendo a radiação gama, Bruce Banner passa a se transformar em um ser gigantesco e verde que expressa no corpo todos os seus demônios mais íntimos e pessoais.</desc>
+    <category lang="pt-BR">Fantasy</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212010000 +0000" stop="20261212024500 +0000">
+    <title lang="pt-BR">Venom - Tempo de Carnificina</title>
+    <desc lang="pt-BR">Eddie Brock e seu simbionte alienígena estabeleceram algumas regras básicas. Embora Venom preferisse passar todo o seu tempo devorando vilões, Eddie está agora determinado a retomar sua carreira no jornalismo. O assassino em série Cletus Kasady - que deseja falar com Eddie sobre suas vítimas - surge exatamente no momento certo. Quando Kasady se transforma no brutal Carnificina durante sua execução e semeia o caos, Venom é forçado a intervir.</desc>
+    <category lang="pt-BR">Action</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212024500 +0000" stop="20261212051000 +0000">
+    <title lang="pt-BR">O Protetor</title>
+    <desc lang="pt-BR">O ex-agente secreto Robert McCall acredita que seu passado ficou para trás e tenta viver uma nova vida. Ele conhece Alina, uma jovem que está sob poder de uma quadrilha russa, e simplesmente não consegue ignorá-la. Munido de suas extraordinárias habilidades, ele ressurge como um verdadeiro anjo vingador. Longe da aposentadoria e com um novo desejo de fazer justiça, McCall decide ajudar quem foi brutalizado e oprimido.</desc>
+    <category lang="pt-BR">Action</category>
+    <rating>
+      <value>R</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212051000 +0000" stop="20261212065500 +0000">
+    <title lang="pt-BR">Alice: Subservience</title>
+    <desc lang="pt-BR">Alice é uma androide com inteligência artificial adquirida por uma família para ajudar nas tarefas domésticas. O problema é que ela logo quer ocupar o lugar da mãe.</desc>
+    <category lang="pt-BR">Science fiction</category>
+    <rating>
+      <value>R</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212065500 +0000" stop="20261212085500 +0000">
+    <title lang="pt-BR">Lutando pela Família</title>
+    <desc lang="pt-BR">Uma jovem deseja lutar na WWE, a associação estadunidense de wrestling, mas, para concretizar o seu sonho, precisa convencer seus pais e suportar uma dura rotina de treinamentos.</desc>
+    <category lang="pt-BR">Comedy drama</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212085500 +0000" stop="20261212093000 +0000">
+    <title lang="pt-BR">Making the Movies</title>
+    <desc lang="pt-BR">Conheça técnicas e tendências de produção de Hollywood, que fazem os filmes ganharem vida.</desc>
+    <category lang="pt-BR">Documentary</category>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212093000 +0000" stop="20261212100000 +0000">
+    <title lang="pt-BR">Making the Movies</title>
+    <desc lang="pt-BR">Conheça técnicas e tendências de produção de Hollywood, que fazem os filmes ganharem vida.</desc>
+    <category lang="pt-BR">Documentary</category>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212100000 +0000" stop="20261212103000 +0000">
+    <title lang="pt-BR">Making the Movies</title>
+    <desc lang="pt-BR">Conheça técnicas e tendências de produção de Hollywood, que fazem os filmes ganharem vida.</desc>
+    <category lang="pt-BR">Documentary</category>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212103000 +0000" stop="20261212110000 +0000">
+    <title lang="pt-BR">Making the Movies</title>
+    <desc lang="pt-BR">Conheça técnicas e tendências de produção de Hollywood, que fazem os filmes ganharem vida.</desc>
+    <category lang="pt-BR">Documentary</category>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212110000 +0000" stop="20261212113000 +0000">
+    <title lang="pt-BR">Making the Movies</title>
+    <desc lang="pt-BR">Conheça técnicas e tendências de produção de Hollywood, que fazem os filmes ganharem vida.</desc>
+    <category lang="pt-BR">Documentary</category>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212113000 +0000" stop="20261212120000 +0000">
+    <title lang="pt-BR">Making the Movies</title>
+    <desc lang="pt-BR">Conheça técnicas e tendências de produção de Hollywood, que fazem os filmes ganharem vida.</desc>
+    <category lang="pt-BR">Documentary</category>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212120000 +0000" stop="20261212123000 +0000">
+    <title lang="pt-BR">Making the Movies</title>
+    <desc lang="pt-BR">Conheça técnicas e tendências de produção de Hollywood, que fazem os filmes ganharem vida.</desc>
+    <category lang="pt-BR">Documentary</category>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212123000 +0000" stop="20261212130000 +0000">
+    <title lang="pt-BR">Making the Movies</title>
+    <desc lang="pt-BR">Conheça técnicas e tendências de produção de Hollywood, que fazem os filmes ganharem vida.</desc>
+    <category lang="pt-BR">Documentary</category>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212130000 +0000" stop="20261212132500 +0000">
+    <title lang="pt-BR">Making the Movies</title>
+    <desc lang="pt-BR">Conheça técnicas e tendências de produção de Hollywood, que fazem os filmes ganharem vida.</desc>
+    <category lang="pt-BR">Documentary</category>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212132500 +0000" stop="20261212150000 +0000">
+    <title lang="pt-BR">Amanhecer Violento</title>
+    <desc lang="pt-BR">O dia estava tranquilo até um grupo de paraquedistas aterrissar no campo de futebol de um colégio. Era o início de uma invasão da Coreia do Norte ao território americano, o que gera pânico nos habitantes da cidade. Decididos a defender o local, oito jovens se escondem nas montanhas e, adotando o nome de sua equipe de futebol, planejam como revidar à invasão das forças militares inimigas.</desc>
+    <category lang="pt-BR">Action</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212150000 +0000" stop="20261212172500 +0000">
+    <title lang="pt-BR">O Hobbit - A Batalha dos Cinco Exércitos</title>
+    <desc lang="pt-BR">O dragão Smaug lança sua fúria ardente contra a Cidade do Lago que fica próxima da montanha de Erebor. Bard consegue derrotá-lo, mas, rapidamente, sem a ameaça do dragão, inicia-se uma batalha pelo controle de Erebor e sua riqueza. Os anões, liderados por Thorin, adentram a montanha e estão dispostos a impedir a entrada de elfos, anões e orcs. Bilbo Bolseiro e Gandalf tentam impedir a guerra.</desc>
+    <category lang="pt-BR">Fantasy</category>
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212172500 +0000" stop="20261212192000 +0000">
+    <title lang="pt-BR">Motoqueiro Fantasma</title>
+    <desc lang="pt-BR">Um jovem chamado Johnny Blaze aceita vender sua alma para salvar a vida do pai. Anos depois, trabalhando como um famoso dublê e motociclista, ele reencontra seu grande amor, Roxanne, que agora é repórter, e o homem com quem fez o pacto, Mefisto. Ele oferece a Johnny a chance de recuperar sua alma caso o destemido piloto aceite se transformar em um agente sobrenatural movido por vingança e justiça: o Motoqueiro Fantasma.</desc>
+    <category lang="pt-BR">Action</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212192000 +0000" stop="20261212210500 +0000">
+    <title lang="pt-BR">Hércules</title>
+    <desc lang="pt-BR">Após completar 12 árduos trabalhos e perder sua família, o semideus Hércules conhece seis assassinos impiedosos e une-se ao grupo em busca de trabalho, até que o rei da trácia o convida para treinar o seu exército.</desc>
+    <category lang="pt-BR">Adventure</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212210500 +0000" stop="20261212231500 +0000">
+    <title lang="pt-BR">Operação Natal</title>
+    <desc lang="pt-BR">Um vilão sequestra o Papai Noel do Polo Norte e um agente E.L.F. - Extremamente Grande e Formidável - une forças com o rastreador mais habilidoso do mundo para encontrá-lo e salvar o Natal.</desc>
+    <category lang="pt-BR">Holiday</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261212231500 +0000" stop="20261213010000 +0000">
+    <title lang="pt-BR">Venom - Tempo de Carnificina</title>
+    <desc lang="pt-BR">Eddie Brock e seu simbionte alienígena estabeleceram algumas regras básicas. Embora Venom preferisse passar todo o seu tempo devorando vilões, Eddie está agora determinado a retomar sua carreira no jornalismo. O assassino em série Cletus Kasady - que deseja falar com Eddie sobre suas vítimas - surge exatamente no momento certo. Quando Kasady se transforma no brutal Carnificina durante sua execução e semeia o caos, Venom é forçado a intervir.</desc>
+    <category lang="pt-BR">Action</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261213010000 +0000" stop="20261213031000 +0000">
+    <title lang="pt-BR">47 Ronin</title>
+    <desc lang="pt-BR">Um grupo de samurais banidos deseja reaver sua honra a partir de uma vingança contra o traiçoeiro Lorde Kira, responsável pela morte do mestre deles. O mais incomodado do grupo é Kai, que passa a ser questionado ao se apaixonar pela filha do mestre.</desc>
+    <category lang="pt-BR">Family</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261213031000 +0000" stop="20261213054000 +0000">
+    <title lang="pt-BR">Apocalypto</title>
+    <desc lang="pt-BR">A civilização maia vive o auge de sua opulência e poder, mas as bases do império começam a ruir. Os líderes acreditam que precisam construir mais templos e sacrificar mais pessoas na tentativa de aplacar a ira dos deuses. Um jovem guerreiro de uma tribo remota é capturado junto com toda a sua aldeia durante um ataque. Ele está destinado a um sacrifício ritual, mas consegue escapar de forma ousada e tenta retornar para sua esposa grávida e seu filho.</desc>
+    <category lang="pt-BR">Adventure</category>
+    <rating>
+      <value>R</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261213054000 +0000" stop="20261213074000 +0000">
+    <title lang="pt-BR">47 Ronin</title>
+    <desc lang="pt-BR">Um grupo de samurais banidos deseja reaver sua honra a partir de uma vingança contra o traiçoeiro Lorde Kira, responsável pela morte do mestre deles. O mais incomodado do grupo é Kai, que passa a ser questionado ao se apaixonar pela filha do mestre.</desc>
+    <category lang="pt-BR">Family</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261213074000 +0000" stop="20261213100000 +0000">
+    <title lang="pt-BR">O Protetor</title>
+    <desc lang="pt-BR">O ex-agente secreto Robert McCall acredita que seu passado ficou para trás e tenta viver uma nova vida. Ele conhece Alina, uma jovem que está sob poder de uma quadrilha russa, e simplesmente não consegue ignorá-la. Munido de suas extraordinárias habilidades, ele ressurge como um verdadeiro anjo vingador. Longe da aposentadoria e com um novo desejo de fazer justiça, McCall decide ajudar quem foi brutalizado e oprimido.</desc>
+    <category lang="pt-BR">Action</category>
+    <rating>
+      <value>R</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261213100000 +0000" stop="20261213103000 +0000">
+    <title lang="pt-BR">Making the Movies</title>
+    <desc lang="pt-BR">Conheça técnicas e tendências de produção de Hollywood, que fazem os filmes ganharem vida.</desc>
+    <category lang="pt-BR">Documentary</category>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261213103000 +0000" stop="20261213110000 +0000">
+    <title lang="pt-BR">Making the Movies</title>
+    <desc lang="pt-BR">Conheça técnicas e tendências de produção de Hollywood, que fazem os filmes ganharem vida.</desc>
+    <category lang="pt-BR">Documentary</category>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261213110000 +0000" stop="20261213113000 +0000">
+    <title lang="pt-BR">Making the Movies</title>
+    <desc lang="pt-BR">Conheça técnicas e tendências de produção de Hollywood, que fazem os filmes ganharem vida.</desc>
+    <category lang="pt-BR">Documentary</category>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261213113000 +0000" stop="20261213120000 +0000">
+    <title lang="pt-BR">Making the Movies</title>
+    <desc lang="pt-BR">Conheça técnicas e tendências de produção de Hollywood, que fazem os filmes ganharem vida.</desc>
+    <category lang="pt-BR">Documentary</category>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261213120000 +0000" stop="20261213123000 +0000">
+    <title lang="pt-BR">Making the Movies</title>
+    <desc lang="pt-BR">Conheça técnicas e tendências de produção de Hollywood, que fazem os filmes ganharem vida.</desc>
+    <category lang="pt-BR">Documentary</category>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261213123000 +0000" stop="20261213130000 +0000">
+    <title lang="pt-BR">Making the Movies</title>
+    <desc lang="pt-BR">Conheça técnicas e tendências de produção de Hollywood, que fazem os filmes ganharem vida.</desc>
+    <category lang="pt-BR">Documentary</category>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261213130000 +0000" stop="20261213145000 +0000">
+    <title lang="pt-BR">As Trapaceiras</title>
+    <desc lang="pt-BR">Uma britânica sedutora e charmosa une forças com uma australiana esperta e divertida para enganar um jovem e ingênuo bilionário do ramo da tecnologia no sul da França.</desc>
+    <category lang="pt-BR">Comedy</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261213145000 +0000" stop="20261213164000 +0000">
+    <title lang="pt-BR">Hércules</title>
+    <desc lang="pt-BR">Após completar 12 árduos trabalhos e perder sua família, o semideus Hércules conhece seis assassinos impiedosos e une-se ao grupo em busca de trabalho, até que o rei da trácia o convida para treinar o seu exército.</desc>
+    <category lang="pt-BR">Adventure</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261213164000 +0000" stop="20261213185500 +0000">
+    <title lang="pt-BR">Rocky</title>
+    <desc lang="pt-BR">Rocky Balboa, um pequeno boxeador da classe trabalhadora da Filadélfia, é arbitrariamente escolhido para lutar contra o campeão dos pesos pesados, Apollo Creed, quando o adversário do invicto lutador agendado para a luta é ferido. Durante o treinamento com o mal-humorado Mickey Goldmill, Rocky timidamente começa um relacionamento com Adrian, a invisível irmã de Paulie, seu amigo empacotador de carne.</desc>
+    <category lang="pt-BR">Drama</category>
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261213185500 +0000" stop="20261213210000 +0000">
+    <title lang="pt-BR">Juntos para Sempre</title>
+    <desc lang="pt-BR">Ethan e sua jovem neta CJ vivem em uma fazenda do Michigan com seu cachorro Bailey. A mãe de CJ decide levá-la embora e Bailey reencarna em um filhote e embarca em uma jornada para acompanhar a garota.</desc>
+    <category lang="pt-BR">Children</category>
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261213210000 +0000" stop="20261213224500 +0000">
+    <title lang="pt-BR">Venom - Tempo de Carnificina</title>
+    <desc lang="pt-BR">Eddie Brock e seu simbionte alienígena estabeleceram algumas regras básicas. Embora Venom preferisse passar todo o seu tempo devorando vilões, Eddie está agora determinado a retomar sua carreira no jornalismo. O assassino em série Cletus Kasady - que deseja falar com Eddie sobre suas vítimas - surge exatamente no momento certo. Quando Kasady se transforma no brutal Carnificina durante sua execução e semeia o caos, Venom é forçado a intervir.</desc>
+    <category lang="pt-BR">Action</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme channel="AMCBRHD.br (m3u4u)" start="20261213224500 +0000" stop="20261214010000 +0000">
+    <title lang="pt-BR">Caça-Fantasmas</title>
+    <desc lang="pt-BR">A investigadora paranormal Abby Yates se une à física Erin Gilbert para tentar provar a existência de fantasmas na sociedade moderna. Gilbert e Yates recrutam a ajuda da engenheira Jillian Holtzmann quando estranhas aparições começam a acontecer em Nova York. Patty Tolan, que conhece a cidade de ponta a ponta, acaba se unindo ao grupo. Juntas, elas se preparam para uma épica batalha contra milhares de fantasmas que atacam Times Square e começam a possuir a população.</desc>
+    <category lang="pt-BR">Comedy</category>
+    <rating>
+      <value>PG-13</value>
     </rating>
   </programme>
   <programme channel="ANIPBHD.br" start="20261210233000 +0000" stop="20261211001700 +0000">
@@ -17614,28 +19649,12 @@
       <value>PG-13</value>
     </rating>
   </programme>
-  <programme channel="HBOPOP.br" start="20261211174500 +0000" stop="20261211193000 +0000">
-    <title lang="pt-BR">O Turista</title>
-    <desc lang="pt-BR">Em viagem à Europa após uma decepção amorosa, o professor Frank Tupelo encontra a misteriosa Elise. O que começa como um flerte casual logo o arrasta para uma aventura perigosa de conspiração internacional entre espiões e criminosos.</desc>
-    <category lang="pt-BR">Thriller</category>
-    <rating>
-      <value>PG-13</value>
-    </rating>
-  </programme>
   <programme channel="HBOPOP.br" start="20261211175000 +0000" stop="20261211194200 +0000">
     <title lang="pt-BR">O Turista</title>
     <desc lang="pt-BR">Em viagem à Europa após uma decepção amorosa, o professor Frank Tupelo encontra a misteriosa Elise. O que começa como um flerte casual logo o arrasta para uma aventura perigosa de conspiração internacional entre espiões e criminosos.</desc>
     <category lang="pt-BR">Thriller</category>
     <rating>
       <value>PG-13</value>
-    </rating>
-  </programme>
-  <programme channel="HBOPOP.br" start="20261211193000 +0000" stop="20261211211500 +0000">
-    <title lang="pt-BR">Se Beber, Não Case! Parte 2</title>
-    <desc lang="pt-BR">Dois anos depois da desastrosa despedida de solteiro de Doug em Las Vegas, agora é a vez de Stu. Ele decide se casar na Tailândia, país de sua futura mulher. Com medo de que os incidentes da despedida de solteiro em Las Vegas se repitam, Stu organiza muito bem a comemoração, mas nada sai como o esperado, e as confusões prometem ser inimagináveis.</desc>
-    <category lang="pt-BR">Comedy</category>
-    <rating>
-      <value>R</value>
     </rating>
   </programme>
   <programme channel="HBOPOP.br" start="20261211194200 +0000" stop="20261211212500 +0000">
@@ -17646,28 +19665,12 @@
       <value>R</value>
     </rating>
   </programme>
-  <programme channel="HBOPOP.br" start="20261211211500 +0000" stop="20261211230500 +0000">
-    <title lang="pt-BR">Orgulho e Preconceito e Zumbis</title>
-    <desc lang="pt-BR">Na Inglaterra vitoriana, uma misteriosa praga de zumbis transforma o país em campo de batalha. Elizabeth Bennet, exímia lutadora, supera suas diferenças com o arrogante Sr. Darcy para formarem uma improvável aliança e salvarem todos dos mortos-vivos.</desc>
-    <category lang="pt-BR">Horror</category>
-    <rating>
-      <value>PG-13</value>
-    </rating>
-  </programme>
   <programme channel="HBOPOP.br" start="20261211212500 +0000" stop="20261211231800 +0000">
     <title lang="pt-BR">Orgulho e Preconceito e Zumbis</title>
     <desc lang="pt-BR">Na Inglaterra vitoriana, uma misteriosa praga de zumbis transforma o país em campo de batalha. Elizabeth Bennet, exímia lutadora, supera suas diferenças com o arrogante Sr. Darcy para formarem uma improvável aliança e salvarem todos dos mortos-vivos.</desc>
     <category lang="pt-BR">Horror</category>
     <rating>
       <value>PG-13</value>
-    </rating>
-  </programme>
-  <programme channel="HBOPOP.br" start="20261211230500 +0000" stop="20261212010000 +0000">
-    <title lang="pt-BR">Superbad - É Hoje</title>
-    <desc lang="pt-BR">Os adolescentes Seth e Evan têm grandes esperanças para uma festa de formatura. Eles pretendem beber e conquistar as garotas para que eles possam se tornar parte da turma mais popular da escola, mas enfrentam vários percalços.</desc>
-    <category lang="pt-BR">Comedy</category>
-    <rating>
-      <value>R</value>
     </rating>
   </programme>
   <programme channel="HBOPOP.br" start="20261211231800 +0000" stop="20261212011400 +0000">
@@ -17718,38 +19721,6 @@
     <category lang="pt-BR">Comedy</category>
     <rating>
       <value>PG-13</value>
-    </rating>
-  </programme>
-  <programme channel="HBOPOP.br" start="20261212090000 +0000" stop="20261212100500 +0000">
-    <title lang="pt-BR">Sarah Squirm - Em Carne Viva</title>
-    <desc lang="pt-BR">O alter ego profano de Sarah Sherman, Sarah Squirm, libera uma hora de nojeiras repleta de fluidos corporais, confissões que expõem feridas abertas e piadas que deixam cicatrizes na alma.</desc>
-    <category lang="pt-BR">Special</category>
-    <rating>
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme channel="HBOPOP.br" start="20261212100500 +0000" stop="20261212114500 +0000">
-    <title lang="pt-BR">A Inveja Mata</title>
-    <desc lang="pt-BR">Tim tem a oportunidade de investir no Vaporizador, a última invenção de seu amigo Nick, que afirma que o produto faz qualquer substância desaparecer. Tim não aceita investir no Vaporizador porque acha que não vai ganhar muito, porém a invenção torna-se lucrativa. Enquanto a vida de Tim desmorona, a de Nick melhora, causando uma tensão entre os dois, até que o misterioso J-Man se envolve.</desc>
-    <category lang="pt-BR">Comedy</category>
-    <rating>
-      <value>PG-13</value>
-    </rating>
-  </programme>
-  <programme channel="HBOPOP.br" start="20261212114500 +0000" stop="20261212133000 +0000">
-    <title lang="pt-BR">Minhas Adoráveis Ex-Namoradas</title>
-    <desc lang="pt-BR">Connor é um fotógrafo de celebridades que desfruta da vida de solteiro com várias mulheres. Às vésperas do casamento do seu irmão, Connor recebe a visita dos espíritos de suas amantes rejeitadas, que o levam para uma odisseia através de seus relacionamentos fracassados para descobrir o motivo de Connor ser um mulherengo. Se houver alguma esperança, ele ainda pode encontrar um verdadeiro amor.</desc>
-    <category lang="pt-BR">Romantic comedy</category>
-    <rating>
-      <value>PG-13</value>
-    </rating>
-  </programme>
-  <programme channel="HBOPOP.br" start="20261212133000 +0000" stop="20261212150500 +0000">
-    <title lang="pt-BR">Professora sem Classe</title>
-    <desc lang="pt-BR">Para a maioria, o ensino é uma profissão honrosa, exceto para Elizabeth. A desbocada e embriagada professora mal pode esperar para se casar com um homem rico e largar o emprego, mas assim que seu namorado a deixa, ela precisa repensar sobre seus planos. Quando Scott Delacorte, um professor substituto bonito e rico chega à escola, Elizabeth encontra nele uma saída para sua situação, mas terá de enfrentar a forte concorrência de Amy, uma colega popular e alegre.</desc>
-    <category lang="pt-BR">Romantic comedy</category>
-    <rating>
-      <value>15</value>
     </rating>
   </programme>
   <programme channel="HBOPOP.br" start="20261212150500 +0000" stop="20261212164500 +0000">
@@ -27283,166 +29254,6 @@
     <category lang="pt-BR">Newsmagazine</category>
     <episode-num system="onscreen">S2026E2773</episode-num>
   </programme>
-  <programme channel="REDETV.br" start="20261211180000 +0000" stop="20261211200000 +0000">
-    <title lang="pt-BR">A Tarde É Sua</title>
-    <desc lang="pt-BR">As novidades do mundo das celebridades com comentários e trocas de ideias sobre as últimas notícias de comportamento, artes, política, saúde, economia e educação e reflexões dinâmicas sobre os assuntos do momento.</desc>
-    <category lang="pt-BR">Entertainment</category>
-    <rating>
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261211200000 +0000" stop="20261211210000 +0000">
-    <title lang="pt-BR">Igreja Universal do Reino de Deus</title>
-    <desc lang="pt-BR">Acompanhe momentos de fé proporcionados pela Igreja Universal do Reino de Deus.</desc>
-    <category lang="pt-BR">Religious</category>
-    <rating>
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261211210000 +0000" stop="20261211223000 +0000">
-    <title lang="pt-BR">RedeTV! Notícias - 2ª Edição</title>
-    <desc lang="pt-BR">Telejornal traz as principais notícias do Brasil e do mundo em tempo real.</desc>
-    <category lang="pt-BR">News</category>
-  </programme>
-  <programme channel="REDETV.br" start="20261211223000 +0000" stop="20261211233000 +0000">
-    <title lang="pt-BR">RedeTV! News</title>
-    <desc lang="pt-BR">Os principais acontecimentos do Brasil e do mundo, com correspondentes internacionais e os melhores comentaristas da imprensa brasileira.</desc>
-    <category lang="pt-BR">News</category>
-  </programme>
-  <programme channel="REDETV.br" start="20261211233000 +0000" stop="20261212003000 +0000">
-    <title lang="pt-BR">Igreja Internacional da Graça de Deus</title>
-    <desc lang="pt-BR">Acompanhe a programação da Igreja Universal da Graça de Deus.</desc>
-    <category lang="pt-BR">Religious</category>
-    <rating>
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261212003000 +0000" stop="20261212004000 +0000">
-    <title lang="pt-BR">Rapidinhas da Fama</title>
-    <desc lang="pt-BR">As últimas novidades do mundo dos famosos de maneira rápida e dinâmica.</desc>
-    <category lang="pt-BR">Variety</category>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261212004000 +0000" stop="20261212014500 +0000">
-    <title lang="pt-BR">TV Fama</title>
-    <desc lang="pt-BR">Tudo o que acontece no mundo das celebridades. As festas mais badaladas, os bastidores dos eventos exclusivos e as casas dos mais ricos e famosos.</desc>
-    <category lang="pt-BR">Variety</category>
-    <rating>
-      <value>A10</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261212014500 +0000" stop="20261212024500 +0000">
-    <title lang="pt-BR">Operação Resgate</title>
-    <desc lang="pt-BR">A rotina do Corpo de Bombeiros e do Samu (Serviço de Atendimento Móvel de Urgência) em São Paulo.</desc>
-    <category lang="pt-BR">Reality</category>
-    <rating>
-      <value>A14</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261212024500 +0000" stop="20261212031500 +0000">
-    <title lang="pt-BR">Leitura Dinâmica</title>
-    <desc lang="pt-BR">Revista eletrônica que apresenta o que foi destaque no dia e o que será manchete amanhã. Os universos da moda, cultura e estilo também são contemplados.</desc>
-    <category lang="pt-BR">Newsmagazine</category>
-  </programme>
-  <programme channel="REDETV.br" start="20261212031500 +0000" stop="20261212060000 +0000">
-    <title lang="pt-BR">Madrugada Animada</title>
-    <desc lang="pt-BR">João Kleber comanda uma atração cheia de humor, pegadinhas e esquetes divertidas.</desc>
-    <category lang="pt-BR">Comedy</category>
-    <rating>
-      <value>14</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261212060000 +0000" stop="20261212080000 +0000">
-    <title lang="pt-BR">Igreja da Graça no Seu Lar</title>
-    <desc lang="pt-BR">Cultos realizados com ensinamentos bíblicos, louvor e adoração.</desc>
-    <category lang="pt-BR">Religious</category>
-    <rating>
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261212080000 +0000" stop="20261212090000 +0000">
-    <title lang="pt-BR">A Hora do Zap</title>
-    <desc lang="pt-BR">Exibição dos vídeos mais divertidos e engraçados da internet.</desc>
-    <category lang="pt-BR">Entertainment</category>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261212090000 +0000" stop="20261212100000 +0000">
-    <title lang="pt-BR">Igreja Universal do Reino de Deus</title>
-    <desc lang="pt-BR">Acompanhe momentos de fé proporcionados pela Igreja Universal do Reino de Deus.</desc>
-    <category lang="pt-BR">Religious</category>
-    <rating>
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261212100000 +0000" stop="20261212103000 +0000">
-    <title lang="pt-BR">Ultrafarma</title>
-    <desc lang="pt-BR">Confira a venda de remédios pela televisão promovida pela Ultrafarma.</desc>
-    <category lang="pt-BR">Consumer</category>
-    <rating>
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261212103000 +0000" stop="20261212113000 +0000">
-    <title lang="pt-BR">Santuário de São Judas Tadeu</title>
-    <sub-title lang="pt-BR">Santa Missa</sub-title>
-    <desc lang="pt-BR">As missas e eventos do Santuário de São Judas Tadeu.</desc>
-    <category lang="pt-BR">Religious</category>
-    <rating>
-      <value>AL</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261212113000 +0000" stop="20261212120000 +0000">
-    <title lang="pt-BR">Ultrafarma</title>
-    <desc lang="pt-BR">Confira a venda de remédios pela televisão promovida pela Ultrafarma.</desc>
-    <category lang="pt-BR">Consumer</category>
-    <rating>
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261212120000 +0000" stop="20261212123000 +0000">
-    <title lang="pt-BR">Vitória em Cristo</title>
-    <desc lang="pt-BR">Acompanhe a palavra de Deus com o pastor Silas Malafaia.</desc>
-    <category lang="pt-BR">Religious</category>
-    <rating>
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261212123000 +0000" stop="20261212130000 +0000">
-    <title lang="pt-BR">Ultrafarma</title>
-    <desc lang="pt-BR">Confira a venda de remédios pela televisão promovida pela Ultrafarma.</desc>
-    <category lang="pt-BR">Consumer</category>
-    <rating>
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261212130000 +0000" stop="20261212133000 +0000">
-    <title lang="pt-BR">A Voz de Deus</title>
-    <desc lang="pt-BR">O culto de celebração e adoração a Deus.</desc>
-    <category lang="pt-BR">Religious</category>
-    <rating>
-      <value>AL</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261212133000 +0000" stop="20261212140000 +0000">
-    <title lang="pt-BR">Ultrafarma</title>
-    <desc lang="pt-BR">Confira a venda de remédios pela televisão promovida pela Ultrafarma.</desc>
-    <category lang="pt-BR">Consumer</category>
-    <rating>
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme channel="REDETV.br" start="20261212140000 +0000" stop="20261212150000 +0000">
-    <title lang="pt-BR">Igreja Universal do Reino de Deus</title>
-    <desc lang="pt-BR">Acompanhe momentos de fé proporcionados pela Igreja Universal do Reino de Deus.</desc>
-    <category lang="pt-BR">Religious</category>
-    <rating>
-      <value>L</value>
-    </rating>
-  </programme>
   <programme channel="REDETV.br" start="20261212150000 +0000" stop="20261212160000 +0000">
     <title lang="pt-BR">Assembleia de Deus - Brás</title>
     <desc lang="pt-BR">A Assembleia de Deus busca os dons espirituais ressaltando sempre a ordem nos cultos.</desc>
@@ -28134,97 +29945,6 @@
     <desc lang="pt-BR">Um resumo geral dos fatos que marcaram a semana no Brasil e no mundo.</desc>
     <category lang="pt-BR">Newsmagazine</category>
     <episode-num system="onscreen">S2026E50</episode-num>
-  </programme>
-  <programme channel="SBT.br" start="20261213031500 +0000" stop="20261213041500 +0000">
-    <title lang="pt-BR">Programa do João no SBT</title>
-    <desc lang="pt-BR">João Silva apresenta entrevistas que revelam novas facetas de figuras consagradas. Além disso, o programa promove encontros emocionantes e quadros divertidos que mesclam jogos e histórias.</desc>
-    <category lang="pt-BR">Variety</category>
-    <rating>
-      <value>A10</value>
-    </rating>
-  </programme>
-  <programme channel="SBT.br" start="20261213041500 +0000" stop="20261213053000 +0000">
-    <title lang="pt-BR">Sabadão de Todos</title>
-    <desc lang="pt-BR">Programa busca entreter e realizar sonhos com sorteios, emoção e diversão.</desc>
-    <category lang="pt-BR">Variety</category>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme channel="SBT.br" start="20261213053000 +0000" stop="20261213090000 +0000">
-    <title lang="pt-BR">SBT Notícias</title>
-    <desc lang="pt-BR">Os principais assuntos e notícias do Brasil e do mundo e tudo que ganhou repercussão durante o dia.</desc>
-    <category lang="pt-BR">News</category>
-  </programme>
-  <programme channel="SBT.br" start="20261213090000 +0000" stop="20261213100000 +0000">
-    <title lang="pt-BR">SBT Notícias</title>
-    <desc lang="pt-BR">Os principais assuntos e notícias do Brasil e do mundo e tudo que ganhou repercussão durante o dia.</desc>
-    <category lang="pt-BR">News</category>
-  </programme>
-  <programme channel="SBT.br" start="20261213100000 +0000" stop="20261213103000 +0000">
-    <title lang="pt-BR">Pé na Estrada</title>
-    <desc lang="pt-BR">Matérias que abordam diferentes temas como cidadania e segurança.</desc>
-    <category lang="pt-BR">Public affairs</category>
-    <rating>
-      <value>AL</value>
-    </rating>
-  </programme>
-  <programme channel="SBT.br" start="20261213103000 +0000" stop="20261213113000 +0000">
-    <title lang="pt-BR">SBT Sports</title>
-    <desc lang="pt-BR">Os principais acontecimentos das competições esportivas mais importantes do Brasil e do mundo, com análises dos jogos e comentários de especialistas.</desc>
-    <category lang="pt-BR">News</category>
-  </programme>
-  <programme channel="SBT.br" start="20261213113000 +0000" stop="20261213120000 +0000">
-    <title lang="pt-BR">Webmotors</title>
-    <desc lang="pt-BR">Tudo sobre carros, desde anúncios de vendas automotivas até informações sobre lançamentos.</desc>
-    <category lang="pt-BR">Auto</category>
-    <rating>
-      <value>AL</value>
-    </rating>
-  </programme>
-  <programme channel="SBT.br" start="20261213120000 +0000" stop="20261213123000 +0000">
-    <title lang="pt-BR">Box Aberto</title>
-    <desc lang="pt-BR">Programa dedicado a carros, motores e todo o estilo de vida automotivo.</desc>
-    <category lang="pt-BR">Auto</category>
-  </programme>
-  <programme channel="SBT.br" start="20261213123000 +0000" stop="20261213140000 +0000">
-    <title lang="pt-BR">Notícias Impressionantes</title>
-    <desc lang="pt-BR">Acompanhe uma série de vídeos curiosos da internet que aconteceram no Brasil e no mundo.</desc>
-    <category lang="pt-BR">News</category>
-  </programme>
-  <programme channel="SBT.br" start="20261213140000 +0000" stop="20261213141500 +0000">
-    <title lang="pt-BR">Sorteio da Tele Sena</title>
-    <desc lang="pt-BR">A Tele Sena é um título de capitalização que dá prêmios em dinheiro. Os consumidores podem adquirir sua Tele Sena em casas lotéricas ou agências dos Correios.</desc>
-    <category lang="pt-BR">Shopping</category>
-    <rating>
-      <value>AL</value>
-    </rating>
-  </programme>
-  <programme channel="SBT.br" start="20261213141500 +0000" stop="20261213210000 +0000">
-    <title lang="pt-BR">Domingo Legal</title>
-    <desc lang="pt-BR">Programa de auditório com músicas, celebridades, notícias e reportagens, comandado pelo apresentador Celso Portiolli.</desc>
-    <category lang="pt-BR">Variety</category>
-    <rating>
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme channel="SBT.br" start="20261213210000 +0000" stop="20261213220000 +0000">
-    <title lang="pt-BR">The Voice Brasil</title>
-    <sub-title lang="pt-BR">Semifinal</sub-title>
-    <desc lang="pt-BR">Quatro grandes nomes da música brasileira treinam vozes promissoras e competem em equipes para revelar novos talentos. Ao final de diversas fases, o público decide quem leva para casa o prêmio de 500 mil reais e um contrato com uma grande gravadora.</desc>
-    <category lang="pt-BR">Competition reality</category>
-    <episode-num system="onscreen">S14E12</episode-num>
-    <rating>
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme channel="SBT.br" start="20261213220000 +0000" stop="20261214030000 +0000">
-    <title lang="pt-BR">Programa Silvio Santos com Patrícia Abravanel</title>
-    <desc lang="pt-BR">Patricia Abravanel comanda um divertido programa, interagindo com o público e levando muita alegria para toda a família nas tardes dos domingos.</desc>
-    <category lang="pt-BR">Variety</category>
-    <rating>
-      <value>A12</value>
-    </rating>
   </programme>
   <programme channel="SONYHDB.br" start="20261210230000 +0000" stop="20261211013000 +0000">
     <title lang="pt-BR">Velozes &amp; Furiosos 9</title>
