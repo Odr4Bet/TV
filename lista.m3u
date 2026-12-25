@@ -36,21 +36,21 @@ http://179.0.44.23:22080/AXN/playlist.m3u8
 #EXTINF:-1 group-title="Canais | FILMES E SERIES" tvg-logo="https://imgur.com/v3a4Afr.png" tvg-id="Cinemax.br (src05)",CINEMAX HD
 http://190.83.85.68/cinemax/index.m3u8
 #EXTINF:-1 group-title="Canais | FILMES E SERIES" tvg-logo="https://imgur.com/IKjcTJH.png" tvg-id="HBOHDB.br",HBO HD
-http://138.204.86.4:8080/HBO/index.m3u8
+http://45.185.15.154:9080/stream/17/index.m3u8
 #EXTINF:-1 group-title="Canais | FILMES E SERIES" tvg-logo="https://imgur.com/smM7mYc.png" tvg-id="HBO2BHD.br",HBO 2 HD
-http://138.204.86.4:8080/HBO2/index.m3u8
+http://45.185.15.154:9080/stream/18/index.m3u8
 #EXTINF:-1 group-title="Canais | FILMES E SERIES" tvg-logo="https://i.imgur.com/VGBP9wj.png" tvg-id="HBOPBHD.br",HBO+ HD
-http://138.204.86.4:8080/HBO_PLUS/index.m3u8
+http://45.185.15.154:9080/stream/19/index.m3u8
 #EXTINF:-1 group-title="Canais | FILMES E SERIES" tvg-logo="https://imgur.com/2dINPFY.png" tvg-id="HBOFBE.br",HBO Family HD
-http://138.204.86.4:8080/HBO_FAMILY/index.m3u8
+http://45.185.15.154:9080/stream/20/index.m3u8
 #EXTINF:-1 group-title="Canais | FILMES E SERIES" tvg-logo="https://imgur.com/OzINH3M.png" tvg-id="HBOSBHD.br (m3u4u)",HBO SIGNATURE HD
-http://138.204.86.4:8080/HBO_SIGNATURE/index.m3u8
+http://45.185.15.154:9080/stream/21/index.m3u8
 #EXTINF:-1 group-title="Canais | FILMES E SERIES" tvg-logo="https://i.imgur.com/UnA8duG.png" tvg-id="HBOPOP.br",HBO POP HD
-http://138.204.86.4:8080/HBO_POP_HD/index.m3u8
+http://45.185.15.154:9080/stream/22/index.m3u8
 #EXTINF:-1 group-title="Canais | FILMES E SERIES" tvg-logo="https://i.imgur.com/kOAujW1.png" tvg-id="HBOMUND.br",HBO MUNDI HD
-http://138.204.86.4:8080/HBO_MUNDI_HD/index.m3u8
+http://45.185.15.154:9080/stream/25/index.m3u8
 #EXTINF:-1 group-title="Canais | FILMES E SERIES" tvg-logo="https://i.imgur.com/Mkxd6PK.png" tvg-id="HBOXTRM.br (m3u4u)",HBO Xtreme HD
-http://138.204.86.4:8080/HBO_EXTREME_HD/index.m3u8
+http://45.185.15.154:9080/stream/26/index.m3u8
 #EXTINF:-1 group-title="Canais | FILMES E SERIES" tvg-logo="https://i.imgur.com/lAPINbh.png" tvg-id="LIFEBHD.br",Lifetime HD
 http://138.204.86.4:8080/LIFE_TIME_HD/index.m3u8
 #EXTINF:-1 group-title="Canais | FILMES E SERIES" tvg-logo="https://imgur.com/H03jUu1.png" tvg-id="MGPIXHD.br",MEGAPIX HD
@@ -118,21 +118,23 @@ http://hls1.sua.tv:80/live/discoverychannelfhd/s.m3u8
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://i.imgur.com/1Hm6dQU.png" tvg-id="DSB.br (m3u4u)",Discovery Science HD
 http://138.204.86.4:8080/DISCOVERY_SCIENCE_HD/index.m3u8
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://i.imgur.com/VSezlWv.png" tvg-id="DHEAB.br (m3u4u)",Disc. Home & Health HD
-http://hls1.sua.tv:80/live/discoveryhehfhd/s.m3u8
+http://45.185.15.154:9080/stream/52/index.m3u8
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://i.imgur.com/NUFWsJ0.png" tvg-id="DISCOVERY THEATER HD.br (src09)",Discovery Theater HD
-http://138.204.86.4:8080/DISCOVERY_THEATER_HD/index.m3u8
+http://45.185.15.154:9080/stream/55/index.m3u8
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://i.imgur.com/lH1Srp9.png" tvg-id="Discovery Turbo HD.br (src09)",Discovery Turbo HD
-http://185.152.67.187:14367/
+http://45.185.15.154:9080/stream/53/index.m3u8
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://i.imgur.com/6sTkahx.png" tvg-id="DWHDB.br (m3u4u)",Discovery World HD
-http://138.204.86.4:8080/DISCOVERY_WORLD_HD/index.m3u8
+http://45.185.15.154:9080/stream/56/index.m3u8
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://i.imgur.com/t97qwNh.png" tvg-id="São.Paulo/SP..Animal.Planet.HD.br (src05)",Animal Planet HD
 http://138.204.86.4:8080/ANIMAL_PLANET_HD/index.m3u8
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://i.imgur.com/t97qwNh.png" tvg-id="ANIPBHD.br",Animal Planet HD²
 http://138.204.86.4:8080/ANIMAL_PLANET_HD/index.m3u8
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://i.imgur.com/0rNNqVy.png" tvg-id="History HD.br (src09)",History HD
-http://138.204.86.4:8080/HISTORY_HD/index.m3u8
+http://45.185.15.154:9080/stream/35/index.m3u8
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://i.imgur.com/rgDKfki.png" tvg-id="H2BHD.br (m3u4u)",History 2 HD
 http://185.152.67.187:14392/
+#EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://i.imgur.com/OJWv4Ij.png" tvg-id="ID HD.br",ID HD
+http://45.185.15.154:9080/stream/56/index.m3u8
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="http://2.bp.blogspot.com/-YLvYyrLM0Tc/XmQENo4hcuI/AAAAAAAACQs/jKWMWXYMuvIhu7iXvLJCm-9BEONKMcqxwCK4BGAYYCw/s400/MULTICHO.png" tvg-id="Multishow.br (src05)",MULTISHOW
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8975.m3u8
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s78279_light_360w_270h.png?v=d8e344874aa1d01421b6" tvg-id="PRMBOXB.br (m3u4u)",PRIME BOX
@@ -151,8 +153,6 @@ http://200.229.190.189:8001/play/a01g
 https://stream.s23-cloudfront-net.lat/8e8e8b142192ea65/gnt.m3u8
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://i.imgur.com/dT19vNc.png" tvg-id="HGTVBH.br",HGTV HD
 http://200.229.190.189:8001/play/a01b
-#EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://i.imgur.com/OJWv4Ij.png" tvg-id="ID HD.br",ID HD
-http://138.204.86.4:8080/ID_HD/index.m3u8
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://i.imgur.com/jlhvLJb.png" tvg-id="",Motorvision |PT HD
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2182
 #EXTINF:-1 group-title="Canais | VARIEDADES" tvg-logo="https://i.imgur.com/jlhvLJb.png" tvg-id="",Motorvision FHD
